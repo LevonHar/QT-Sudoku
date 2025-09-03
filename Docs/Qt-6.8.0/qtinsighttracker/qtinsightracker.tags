@@ -1,0 +1,522 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tagfile>
+    <compound kind="class">
+        <name>QtInsightTracker.InsightCategory</name>
+        <filename>qml-qtinsighttracker-insightcategory.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtInsightTracker.InsightConfiguration</name>
+        <filename>qml-qtinsighttracker-insightconfiguration.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtInsightTracker.InsightTracker</name>
+        <filename>qml-qtinsighttracker-insighttracker.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>clearCache</name>
+            <anchorfile>qml-qtinsighttracker-insighttracker.html</anchorfile>
+            <anchor>clearCache-method</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>dimensionData</name>
+            <anchorfile>qml-qtinsighttracker-insighttracker.html</anchorfile>
+            <anchor>dimensionData-method</anchor>
+            <arglist>(const QString &amp;key, double value)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>interaction</name>
+            <anchorfile>qml-qtinsighttracker-insighttracker.html</anchorfile>
+            <anchor>interaction-method</anchor>
+            <arglist>(string name, const QString &amp;contextKey, double contextValue, string category)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>interaction</name>
+            <anchorfile>qml-qtinsighttracker-insighttracker.html</anchorfile>
+            <anchor>interaction-method</anchor>
+            <arglist>(string name, string category)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>startNewSession</name>
+            <anchorfile>qml-qtinsighttracker-insighttracker.html</anchorfile>
+            <anchor>startNewSession-method</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>transition</name>
+            <anchorfile>qml-qtinsighttracker-insighttracker.html</anchorfile>
+            <anchor>transition-method</anchor>
+            <arglist>(string name)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>transition</name>
+            <anchorfile>qml-qtinsighttracker-insighttracker.html</anchorfile>
+            <anchor>transition-method</anchor>
+            <arglist>(string name, const QString &amp;contextKey, double contextValue)</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QInsightConfiguration</name>
+        <filename>qinsightconfiguration.html</filename>
+        <base>QObject</base>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual QString</type>
+            <name>userId</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>userId</anchor>
+            <arglist>() = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual QStringList</type>
+            <name>categories</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>categories</anchor>
+            <arglist>() = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual QStringList</type>
+            <name>events</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>events</anchor>
+            <arglist>() = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual bool</type>
+            <name>isValid</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>isValid</anchor>
+            <arglist>() = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>appBuildChanged</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>appBuild-prop</anchor>
+            <arglist>(const QString &amp;appBuild)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>batchSizeChanged</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>batchSize-prop</anchor>
+            <arglist>(int batchSize)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>categoriesChanged</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>categories-prop</anchor>
+            <arglist>(const QStringList &amp;categories)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>deviceModelChanged</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>deviceModel-prop</anchor>
+            <arglist>(const QString &amp;deviceModel)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>deviceScreenTypeChanged</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>deviceScreenType-prop</anchor>
+            <arglist>(const QString &amp;deviceScreenType)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>deviceVariantChanged</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>deviceVariant-prop</anchor>
+            <arglist>(const QString &amp;deviceVariant)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>eventsChanged</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>event-prop</anchor>
+            <arglist>(const QStringList &amp;events)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>platformChanged</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>platform-prop</anchor>
+            <arglist>(const QString &amp;platform)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>remoteConfigChanged</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>remoteConfig-prop</anchor>
+            <arglist>(bool enabled)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>remoteConfigIntervalChanged</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>remoteConfigInterval-prop</anchor>
+            <arglist>(int syncInterval)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>serverChanged</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>server-prop</anchor>
+            <arglist>(const QString &amp;server)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual void</type>
+            <name>setAppBuild</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>setAppBuild</anchor>
+            <arglist>(const QString &amp;appBuild) = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual void</type>
+            <name>setBatchSize</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>setBatchSize</anchor>
+            <arglist>(int batchSize) = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual void</type>
+            <name>setCategories</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>setCategories</anchor>
+            <arglist>(const QStringList &amp;categories) = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual void</type>
+            <name>setDeviceModel</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>setDeviceModel</anchor>
+            <arglist>(const QString &amp;deviceModel) = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual void</type>
+            <name>setDeviceScreenType</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>setDeviceScreenType</anchor>
+            <arglist>(const QString &amp;deviceScreenType) = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual void</type>
+            <name>setDeviceVariant</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>setDeviceVariant</anchor>
+            <arglist>(const QString &amp;deviceVariant) = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual void</type>
+            <name>setEvents</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>setEvents</anchor>
+            <arglist>(const QStringList &amp;events) = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual void</type>
+            <name>setPlatform</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>setPlatform</anchor>
+            <arglist>(const QString &amp;platform) = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual void</type>
+            <name>setRemoteConfig</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>setRemoteConfig</anchor>
+            <arglist>(bool enabled) = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual void</type>
+            <name>setRemoteConfigInterval</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>setRemoteConfigInterval</anchor>
+            <arglist>(int syncInterval) = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual void</type>
+            <name>setServer</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>setServer</anchor>
+            <arglist>(const QString &amp;server) = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual void</type>
+            <name>setStoragePath</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>setStoragePath</anchor>
+            <arglist>(const QString &amp;storagePath) = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual void</type>
+            <name>setStorageSize</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>setStorageSize</anchor>
+            <arglist>(int storageSize) = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual void</type>
+            <name>setStorageType</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>setStorageType</anchor>
+            <arglist>(const QString &amp;storageType) = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual void</type>
+            <name>setSyncInterval</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>setSyncInterval</anchor>
+            <arglist>(int syncInterval) = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual void</type>
+            <name>setToken</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>setToken</anchor>
+            <arglist>(const QString &amp;token) = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual void</type>
+            <name>setUserId</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>setUserId</anchor>
+            <arglist>(const QString &amp;userId) = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>storagePathChanged</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>storagePath-prop</anchor>
+            <arglist>(const QString &amp;storagePath)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>storageSizeChanged</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>storageSize-prop</anchor>
+            <arglist>(int storageSize)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>storageTypeChanged</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>storageType-prop</anchor>
+            <arglist>(const QString &amp;storageType)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>syncIntervalChanged</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>syncInterval-prop</anchor>
+            <arglist>(int syncInterval)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>tokenChanged</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>token-prop</anchor>
+            <arglist>(const QString &amp;token)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>userIdChanged</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>userId-prop</anchor>
+            <arglist>(const QString &amp;userId)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual QString</type>
+            <name>appBuild</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>appBuild</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual QString</type>
+            <name>deviceModel</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>deviceModel</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual QString</type>
+            <name>deviceScreenType</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>deviceScreenType</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual QString</type>
+            <name>deviceVariant</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>deviceVariant</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual QString</type>
+            <name>platform</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>platform</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual QString</type>
+            <name>server</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>server</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual QString</type>
+            <name>storagePath</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>storagePath</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual QString</type>
+            <name>storageType</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>storageType</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual QString</type>
+            <name>token</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>token</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual bool</type>
+            <name>remoteConfig</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>remoteConfig</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual int</type>
+            <name>batchSize</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>batchSize</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual int</type>
+            <name>remoteConfigInterval</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>remoteConfigInterval</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual int</type>
+            <name>storageSize</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>storageSize</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual int</type>
+            <name>syncInterval</name>
+            <anchorfile>qinsightconfiguration.html</anchorfile>
+            <anchor>syncInterval</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QInsightTracker</name>
+        <filename>qinsighttracker.html</filename>
+        <base>QObject</base>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QInsightTracker</name>
+            <anchorfile>qinsighttracker.html</anchorfile>
+            <anchor>QInsightTracker</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>clearCache</name>
+            <anchorfile>qinsighttracker.html</anchorfile>
+            <anchor>clearCache</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setEnabled</name>
+            <anchorfile>qinsighttracker.html</anchorfile>
+            <anchor>setEnabled</anchor>
+            <arglist>(bool enabled)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>startNewSession</name>
+            <anchorfile>qinsighttracker.html</anchorfile>
+            <anchor>startNewSession</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>~QInsightTracker</name>
+            <anchorfile>qinsighttracker.html</anchorfile>
+            <anchor>dtor.QInsightTracker</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QInsightConfiguration *</type>
+            <name>configuration</name>
+            <anchorfile>qinsighttracker.html</anchorfile>
+            <anchor>configuration</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>isEnabled</name>
+            <anchorfile>qinsighttracker.html</anchorfile>
+            <anchor>isEnabled</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>dimensionData</name>
+            <anchorfile>qinsighttracker.html</anchorfile>
+            <anchor>dimensionData</anchor>
+            <arglist>(const QString &amp;key, QString &amp;value) const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>interaction</name>
+            <anchorfile>qinsighttracker.html</anchorfile>
+            <anchor>interaction</anchor>
+            <arglist>(const QString &amp;name, const QString &amp;category) const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>interaction</name>
+            <anchorfile>qinsighttracker.html</anchorfile>
+            <anchor>interaction-1</anchor>
+            <arglist>(const QString &amp;name, const QString &amp;contextKey, double contextValue, const QString &amp;category) const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>transition</name>
+            <anchorfile>qinsighttracker.html</anchorfile>
+            <anchor>transition</anchor>
+            <arglist>(const QString &amp;name) const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>transition</name>
+            <anchorfile>qinsighttracker.html</anchorfile>
+            <anchor>transition-1</anchor>
+            <arglist>(const QString &amp;name, const QString &amp;contextKey, double contextValue) const const</arglist>
+        </member>
+    </compound>
+</tagfile>

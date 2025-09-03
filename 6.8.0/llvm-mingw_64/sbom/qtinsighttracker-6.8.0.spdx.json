@@ -1,0 +1,1171 @@
+{
+    "SPDXID": "SPDXRef-DOCUMENT",
+    "creationInfo": {
+        "created": "2024-10-02T15:51:33Z",
+        "creators": [
+            "Organization: TheQtCompany",
+            "Tool: Qt Build System"
+        ],
+        "comment": "This SPDX document was created from CMake 3.27.7, using the qt\nbuild system from https://code.qt.io/cgit/qt/qtbase.git/tree/cmake/QtPublicSbomHelpers.cmake"
+    },
+    "dataLicense": "CC0-1.0",
+    "externalDocumentRefs": [
+        {
+            "externalDocumentId": "DocumentRef-qtbase",
+            "spdxDocument": "https://qt.io/spdxdocs/qtbase-6.8.0",
+            "checksum": {
+                "algorithm": "SHA1",
+                "checksumValue": "305e44111680132343c3ed14b603c70da89cd144"
+            }
+        },
+        {
+            "externalDocumentId": "DocumentRef-qtdeclarative",
+            "spdxDocument": "https://qt.io/spdxdocs/qtdeclarative-6.8.0",
+            "checksum": {
+                "algorithm": "SHA1",
+                "checksumValue": "287ad34f951929a3e395ce688eafb9078fa41955"
+            }
+        },
+        {
+            "externalDocumentId": "DocumentRef-qthttpserver",
+            "spdxDocument": "https://qt.io/spdxdocs/qthttpserver-6.8.0",
+            "checksum": {
+                "algorithm": "SHA1",
+                "checksumValue": "dfce38b58b084f21b4f99f2172ec4f6c0fb3f52c"
+            }
+        }
+    ],
+    "hasExtractedLicensingInfos": [
+        {
+            "extractedText": "Licensees holding valid commercial Qt licenses may use this software in\naccordance with the the terms contained in a written agreement between\nyou and The Qt Company. Alternatively, the terms and conditions that were\naccepted by the licensee when buying and/or downloading the\nsoftware do apply.\n\nFor the latest licensing terms and conditions, see https://www.qt.io/terms-conditions.\nFor further information use the contact form at https://www.qt.io/contact-us.\n",
+            "licenseId": "LicenseRef-Qt-Commercial"
+        }
+    ],
+    "name": "qtinsighttracker-6.8.0",
+    "spdxVersion": "SPDX-2.3",
+    "documentNamespace": "https://qt.io/spdxdocs/qtinsighttracker-6.8.0",
+    "packages": [
+        {
+            "SPDXID": "SPDXRef-compiler",
+            "copyrightText": "NOASSERTION",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "name": "Clang",
+            "primaryPackagePurpose": "APPLICATION",
+            "summary": "The compiler as identified by CMake, running on Windows (AMD64)",
+            "supplier": "Organization: Anonymous",
+            "versionInfo": "17.0.3"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-qtinsighttracker",
+            "builtDate": "2024-10-02T15:51:33Z",
+            "comment": "Built by CMake 3.27.7 with RelWithDebInfo configuration for Windows (AMD64)",
+            "copyrightText": "Copyright (C) 2024 The Qt Company Ltd.",
+            "downloadLocation": "git://code.qt.io/qt/qtinsighttracker.git",
+            "externalRefs": [
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qt:6.8.0:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:generic/TheQtCompany/qtinsighttracker@6.8.0",
+                    "referenceType": "purl"
+                }
+            ],
+            "filesAnalyzed": true,
+            "homepage": "https://qt.io",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "name": "qtinsighttracker",
+            "packageVerificationCode": {
+                "packageVerificationCodeValue": "4ca69606a2dbd4480ec4a5de2b0f0e0ebb3b4a2a"
+            },
+            "supplier": "Organization: TheQtCompany",
+            "versionInfo": "6.8.0"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-qtinsighttracker-qt-module-InsightTracker",
+            "copyrightText": "Copyright (C) 2024 The Qt Company Ltd.",
+            "downloadLocation": "git://code.qt.io/qt/qtinsighttracker.git",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:github/qt/qtinsighttracker?library_name=InsightTracker#src/insighttracker",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:generic/TheQtCompany/qtinsighttracker-InsightTracker?vcs_url=https://code.qt.io/qt/qtinsighttracker.git&library_name=InsightTracker#src/insighttracker",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qtinsighttracker:6.8.0:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qt:6.8.0:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                }
+            ],
+            "filesAnalyzed": true,
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseDeclared": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "name": "InsightTracker",
+            "primaryPackagePurpose": "LIBRARY",
+            "supplier": "Organization: TheQtCompany",
+            "versionInfo": "6.8.0"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-qtinsighttracker-qt-module-InsightTrackerQml",
+            "copyrightText": "Copyright (C) 2024 The Qt Company Ltd.",
+            "downloadLocation": "git://code.qt.io/qt/qtinsighttracker.git",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:github/qt/qtinsighttracker?library_name=InsightTrackerQml#src/insighttrackerqml",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:generic/TheQtCompany/qtinsighttracker-InsightTrackerQml?vcs_url=https://code.qt.io/qt/qtinsighttracker.git&library_name=InsightTrackerQml#src/insighttrackerqml",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qtinsighttracker:6.8.0:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qt:6.8.0:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                }
+            ],
+            "filesAnalyzed": true,
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseDeclared": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "name": "InsightTrackerQml",
+            "primaryPackagePurpose": "LIBRARY",
+            "supplier": "Organization: TheQtCompany",
+            "versionInfo": "6.8.0"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-qtinsighttracker-qt-plugin-InsightTrackerQmlplugin",
+            "copyrightText": "Copyright (C) 2024 The Qt Company Ltd.",
+            "downloadLocation": "git://code.qt.io/qt/qtinsighttracker.git",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:github/qt/qtinsighttracker?library_name=InsightTrackerQmlplugin#src/insighttrackerqml",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:generic/TheQtCompany/qtinsighttracker-InsightTrackerQmlplugin?vcs_url=https://code.qt.io/qt/qtinsighttracker.git&library_name=InsightTrackerQmlplugin#src/insighttrackerqml",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qtinsighttracker:6.8.0:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qt:6.8.0:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                }
+            ],
+            "filesAnalyzed": true,
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseDeclared": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "name": "InsightTrackerQmlplugin",
+            "primaryPackagePurpose": "LIBRARY",
+            "supplier": "Organization: TheQtCompany",
+            "versionInfo": "6.8.0"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-qtinsighttracker-qt-plugin-QInsightTrackerPlugin",
+            "copyrightText": "Copyright (C) 2024 The Qt Company Ltd.",
+            "downloadLocation": "git://code.qt.io/qt/qtinsighttracker.git",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:github/qt/qtinsighttracker?library_name=QInsightTrackerPlugin#src/plugins/insighttracker",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:generic/TheQtCompany/qtinsighttracker-QInsightTrackerPlugin?vcs_url=https://code.qt.io/qt/qtinsighttracker.git&library_name=QInsightTrackerPlugin#src/plugins/insighttracker",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qtinsighttracker:6.8.0:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qt:6.8.0:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                }
+            ],
+            "filesAnalyzed": true,
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseDeclared": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "name": "QInsightTrackerPlugin",
+            "primaryPackagePurpose": "LIBRARY",
+            "supplier": "Organization: TheQtCompany",
+            "versionInfo": "6.8.0"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-qtinsighttracker-qt-app-insightuploader",
+            "copyrightText": "Copyright (C) 2024 The Qt Company Ltd.",
+            "downloadLocation": "git://code.qt.io/qt/qtinsighttracker.git",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:github/qt/qtinsighttracker?library_name=insightuploader#tools/insightuploader",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:generic/TheQtCompany/qtinsighttracker-insightuploader?vcs_url=https://code.qt.io/qt/qtinsighttracker.git&library_name=insightuploader#tools/insightuploader",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qtinsighttracker:6.8.0:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qt:6.8.0:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                }
+            ],
+            "filesAnalyzed": true,
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0",
+            "licenseDeclared": "LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0",
+            "name": "insightuploader",
+            "primaryPackagePurpose": "APPLICATION",
+            "supplier": "Organization: TheQtCompany",
+            "versionInfo": "6.8.0"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-qtinsighttracker-qt-app-insighttestserver",
+            "copyrightText": "Copyright (C) 2024 The Qt Company Ltd.",
+            "downloadLocation": "git://code.qt.io/qt/qtinsighttracker.git",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:github/qt/qtinsighttracker?library_name=insighttestserver#tools/insighttestserver",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:generic/TheQtCompany/qtinsighttracker-insighttestserver?vcs_url=https://code.qt.io/qt/qtinsighttracker.git&library_name=insighttestserver#tools/insighttestserver",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qtinsighttracker:6.8.0:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qt:6.8.0:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                }
+            ],
+            "filesAnalyzed": true,
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0",
+            "licenseDeclared": "LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0",
+            "name": "insighttestserver",
+            "primaryPackagePurpose": "APPLICATION",
+            "supplier": "Organization: TheQtCompany",
+            "versionInfo": "6.8.0"
+        }
+    ],
+    "files": [
+        {
+            "SPDXID": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "d244d563f8b34e3d7d7a712e2a3071e8e5a3862e"
+                }
+            ],
+            "copyrightText": "Copyright (C) 2024 The Qt Company Ltd.",
+            "fileName": "./bin/Qt6InsightTracker.dll",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "830c0d7f2de4a26cc8fae0ecb2f0357678299de9"
+                }
+            ],
+            "copyrightText": "Copyright (C) 2024 The Qt Company Ltd.",
+            "fileName": "./lib/libQt6InsightTracker.a",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "68579f94bea201478838f390dfd1886eead028c2"
+                }
+            ],
+            "copyrightText": "Copyright (C) 2024 The Qt Company Ltd.",
+            "fileName": "./bin/Qt6InsightTrackerQml.dll",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml-ImportLibrary",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "ff1274efe1f61298130a0cb0871bce6e70120997"
+                }
+            ],
+            "copyrightText": "Copyright (C) 2024 The Qt Company Ltd.",
+            "fileName": "./lib/libQt6InsightTrackerQml.a",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-qt-plugin-InsightTrackerQmlplugin",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "12d0555b11d630517916b66f6e095e9ac30af240"
+                }
+            ],
+            "copyrightText": "Copyright (C) 2024 The Qt Company Ltd.",
+            "fileName": "./qml/QtInsightTracker/insighttrackerqmlplugin.dll",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-qt-plugin-QInsightTrackerPlugin",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "a269e08aafdedadceb1d39de4ec94f12060fbe97"
+                }
+            ],
+            "copyrightText": "Copyright (C) 2024 The Qt Company Ltd.",
+            "fileName": "./plugins/generic/qinsighttracker.dll",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-qt-app-insightuploader",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "4519e129a61bd00885eb46f55c65480fafda7c84"
+                }
+            ],
+            "copyrightText": "Copyright (C) 2024 The Qt Company Ltd.",
+            "fileName": "./bin/insightuploader.exe",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-qt-app-insighttestserver",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "2658d201e5db5b9d92e3c244e23140c5d71af7ab"
+                }
+            ],
+            "copyrightText": "Copyright (C) 2024 The Qt Company Ltd.",
+            "fileName": "./bin/insighttestserver.exe",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        }
+    ],
+    "relationships": [
+        {
+            "spdxElementId": "SPDXRef-compiler",
+            "comment": "SPDXRef-Package-qtinsighttracker is built by compiler Clang (C:/llvm-mingw/bin/clang++.exe) version 17.0.3",
+            "relatedSpdxElement": "SPDXRef-Package-qtinsighttracker",
+            "relationshipType": "BUILD_DEPENDENCY_OF"
+        },
+        {
+            "spdxElementId": "SPDXRef-DOCUMENT",
+            "relatedSpdxElement": "SPDXRef-Package-qtinsighttracker",
+            "relationshipType": "DESCRIBES"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-module-InsightTracker",
+            "relatedSpdxElement": "DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-PlatformModuleInternal",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-module-InsightTracker",
+            "relatedSpdxElement": "DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-Core",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-module-InsightTracker",
+            "relatedSpdxElement": "DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-Gui",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-module-InsightTracker",
+            "relatedSpdxElement": "DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-Network",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-module-InsightTracker",
+            "relatedSpdxElement": "DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-Sql",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker",
+            "relatedSpdxElement": "SPDXRef-Package-qtinsighttracker-qt-module-InsightTracker",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-module-InsightTracker",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-module-InsightTracker",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/src/insighttracker/InsightTracker_resource.rc",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/include/QtInsightTracker/qtinsighttrackerexports.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsightconfiguration.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsightconfiguration.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsightconfiguration_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsighttracker.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsighttracker.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsighttracker_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsighttracker_p_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qtinsighttracker_global.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qtinsighttrackerexports.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsightreporter.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsightreporter_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsighteventfilter.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsighteventfilter_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsightcategoryfilter_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsightstorage_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qtinsight.conf",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/src/insighttracker/qtinsighttracker-config.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/src/insighttracker/qtinsighttracker-config_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/src/insighttracker/meta_types/qt6insighttracker_relwithdebinfo_metatypes.json.gen",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qsqlitestorage.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qsqlitestorage_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/lib/pkgconfig/Qt6InsightTracker.pc",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-module-InsightTracker",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-module-InsightTracker",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/src/insighttracker/InsightTracker_resource.rc",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/include/QtInsightTracker/qtinsighttrackerexports.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsightconfiguration.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsightconfiguration.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsightconfiguration_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsighttracker.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsighttracker.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsighttracker_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsighttracker_p_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qtinsighttracker_global.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qtinsighttrackerexports.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsightreporter.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsightreporter_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsighteventfilter.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsighteventfilter_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsightcategoryfilter_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsightstorage_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qtinsight.conf",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/src/insighttracker/qtinsighttracker-config.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/src/insighttracker/qtinsighttracker-config_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/src/insighttracker/meta_types/qt6insighttracker_relwithdebinfo_metatypes.json.gen",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qsqlitestorage.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qsqlitestorage_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTracker-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/lib/pkgconfig/Qt6InsightTracker.pc",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-module-InsightTrackerQml",
+            "relatedSpdxElement": "DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-PlatformModuleInternal",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-module-InsightTrackerQml",
+            "relatedSpdxElement": "DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-Core",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-module-InsightTrackerQml",
+            "relatedSpdxElement": "DocumentRef-qtdeclarative:SPDXRef-Package-qtdeclarative-qt-module-Qml",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-module-InsightTrackerQml",
+            "relatedSpdxElement": "DocumentRef-qtdeclarative:SPDXRef-Package-qtdeclarative-qt-module-Quick",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-module-InsightTrackerQml",
+            "relatedSpdxElement": "SPDXRef-Package-qtinsighttracker-qt-module-InsightTracker",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker",
+            "relatedSpdxElement": "SPDXRef-Package-qtinsighttracker-qt-module-InsightTrackerQml",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-module-InsightTrackerQml",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-module-InsightTrackerQml",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/src/insighttrackerqml/InsightTrackerQml_resource.rc",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/include/QtInsightTrackerQml/qtinsighttrackerqmlexports.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/qinsighttrackerqml.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/qinsighttrackerqml_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/qinsightqmlconfiguration.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/qinsightqmlconfiguration_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/qinsightcategory_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/qtinsighttrackerqmlexports.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/src/insighttrackerqml/meta_types/qt6insighttrackerqml_relwithdebinfo_metatypes.json.gen",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/src/insighttrackerqml/insighttrackerqml_qmltyperegistrations.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/src/insighttrackerqml/.qt/rcc/qrc_qmake_QtInsightTracker.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/lib/pkgconfig/Qt6InsightTrackerQml.pc",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-module-InsightTrackerQml",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml-ImportLibrary",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-module-InsightTrackerQml",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml-ImportLibrary",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/src/insighttrackerqml/InsightTrackerQml_resource.rc",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/include/QtInsightTrackerQml/qtinsighttrackerqmlexports.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/qinsighttrackerqml.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/qinsighttrackerqml_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/qinsightqmlconfiguration.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/qinsightqmlconfiguration_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/qinsightcategory_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/qtinsighttrackerqmlexports.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/src/insighttrackerqml/meta_types/qt6insighttrackerqml_relwithdebinfo_metatypes.json.gen",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/src/insighttrackerqml/insighttrackerqml_qmltyperegistrations.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/src/insighttrackerqml/.qt/rcc/qrc_qmake_QtInsightTracker.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-InsightTrackerQml-ImportLibrary",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/lib/pkgconfig/Qt6InsightTrackerQml.pc",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-plugin-InsightTrackerQmlplugin",
+            "relatedSpdxElement": "DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-PlatformPluginInternal",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker",
+            "relatedSpdxElement": "SPDXRef-Package-qtinsighttracker-qt-plugin-InsightTrackerQmlplugin",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-plugin-InsightTrackerQmlplugin",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-qt-plugin-InsightTrackerQmlplugin",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-plugin-InsightTrackerQmlplugin",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-qt-plugin-InsightTrackerQmlplugin",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-plugin-InsightTrackerQmlplugin",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/src/insighttrackerqml/InsightTrackerQmlplugin_QtInsightTrackerPlugin.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-plugin-InsightTrackerQmlplugin",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/src/insighttrackerqml/InsightTrackerQmlplugin_resource.rc",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-plugin-QInsightTrackerPlugin",
+            "relatedSpdxElement": "DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-Core",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-plugin-QInsightTrackerPlugin",
+            "relatedSpdxElement": "DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-PlatformPluginInternal",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-plugin-QInsightTrackerPlugin",
+            "relatedSpdxElement": "SPDXRef-Package-qtinsighttracker-qt-module-InsightTracker",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker",
+            "relatedSpdxElement": "SPDXRef-Package-qtinsighttracker-qt-plugin-QInsightTrackerPlugin",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-plugin-QInsightTrackerPlugin",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-qt-plugin-QInsightTrackerPlugin",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-plugin-QInsightTrackerPlugin",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-qt-plugin-QInsightTrackerPlugin",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-plugin-QInsightTrackerPlugin",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/plugins/insighttracker/main.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-plugin-QInsightTrackerPlugin",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/plugins/insighttracker/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/src/plugins/insighttracker/meta_types/qt6qinsighttrackerplugin_relwithdebinfo_metatypes.json.gen",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-plugin-QInsightTrackerPlugin",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/plugins/insighttracker/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/src/plugins/insighttracker/QInsightTrackerPlugin_resource.rc",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-app-insightuploader",
+            "relatedSpdxElement": "DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-Sql",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-app-insightuploader",
+            "relatedSpdxElement": "DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-PlatformAppInternal",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-app-insightuploader",
+            "relatedSpdxElement": "DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-PlatformCommonInternal",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-app-insightuploader",
+            "relatedSpdxElement": "DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-Core",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-app-insightuploader",
+            "relatedSpdxElement": "SPDXRef-Package-qtinsighttracker-qt-module-InsightTracker",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker",
+            "relatedSpdxElement": "SPDXRef-Package-qtinsighttracker-qt-app-insightuploader",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-app-insightuploader",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-qt-app-insightuploader",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-app-insightuploader",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-qt-app-insightuploader",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-app-insightuploader",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/tools/insightuploader/insightuploader.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-app-insightuploader",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/tools/insightuploader/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/tools/insightuploader/insightuploader_resource.rc",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-app-insighttestserver",
+            "relatedSpdxElement": "DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-Core",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-app-insighttestserver",
+            "relatedSpdxElement": "DocumentRef-qthttpserver:SPDXRef-Package-qthttpserver-qt-module-HttpServer",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-app-insighttestserver",
+            "relatedSpdxElement": "DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-PlatformAppInternal",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-app-insighttestserver",
+            "relatedSpdxElement": "DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-PlatformCommonInternal",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker",
+            "relatedSpdxElement": "SPDXRef-Package-qtinsighttracker-qt-app-insighttestserver",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-app-insighttestserver",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-qt-app-insighttestserver",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtinsighttracker-qt-app-insighttestserver",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-qt-app-insighttestserver",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-app-insighttestserver",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/tools/insighttestserver/main.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-app-insighttestserver",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/tools/insighttestserver/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/tools/insighttestserver/.qt/rcc/qrc_assets.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-app-insighttestserver",
+            "comment": "C:/Users/qt/work/qt/tqtc-qtinsighttracker/tools/insighttestserver/C:/Users/qt/work/qt/tqtc-qtinsighttracker_build/tools/insighttestserver/insighttestserver_resource.rc",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        }
+    ]
+}

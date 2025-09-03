@@ -1,0 +1,10 @@
+dependencies:
+  ../qtdeclarative:
+    ref: 2884c601242f030307a5acdca984b3aa0d34e064
+    required: true
+  ../qthttpserver:
+    ref: eaf6b5dac7c32120802d77cac40b1d13120cca56
+    required: false
+  ../qttools:
+    ref: 3dd2b6ad0dd1a0480628b4cc74cb7b89a89e4a61
+    required: false

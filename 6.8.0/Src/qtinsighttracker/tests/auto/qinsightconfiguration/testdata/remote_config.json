@@ -1,0 +1,13 @@
+{
+    "server": null,
+    "userId": "new user-id",
+    "sync": {
+        "interval": {
+            "seconds": -1,
+            "minutes": 1
+        }
+    },
+    "sync_config": {
+        "enabled": true
+    }
+}

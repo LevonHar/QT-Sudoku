@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<instructionals module="QtInsightTracker">
+    <examples>
+        <example docUrl="qthelp://org.qt-project.qtinsightracker.680/qtinsightracker/qtinsighttracker-coffee-example.html" imageUrl="qthelp://org.qt-project.qtinsightracker.680/qtinsightracker/images/coffee_machine_overview.png" isHighlighted="true" name="Qt Insight - Qt Quick Application" projectPath="insighttracker/coffee/CMakeLists.txt">
+            <description><![CDATA[A Qt Quick application using Qt Insight Tracker.]]></description>
+            <tags>demo,embedded,insight,insighttracker,quick</tags>
+            <fileToOpen>insighttracker/coffee/main.cpp</fileToOpen>
+            <fileToOpen mainFile="true">insighttracker/coffee/main.qml</fileToOpen>
+        </example>
+    </examples>
+</instructionals>

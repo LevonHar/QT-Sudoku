@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QtHelpProject version="1.0">
+    <namespace>org.qt-project.qtinsightracker.680</namespace>
+    <virtualFolder>qtinsightracker</virtualFolder>
+    <metaData name="version" value="6.8.0"/>
+    <filterSection>
+        <toc>
+            <section ref="qtinsighttracker-index.html" title="Qt Insight Tracker">
+                <section ref="qtinsighttracker-module.html" title="C++ Classes">
+                    <section ref="qinsightconfiguration.html" title="QInsightConfiguration Class Reference">
+                        <section ref="qinsightconfiguration-members.html" title="List of all members"/>
+                    </section>
+                    <section ref="qinsighttracker.html" title="QInsightTracker Class Reference">
+                        <section ref="qinsighttracker-members.html" title="List of all members"/>
+                    </section>
+                </section>
+            </section>
+        </toc>
+        <keywords>
+            <keyword name="InsightCategory" id="QML.InsightCategory" ref="qml-qtinsighttracker-insightcategory.html"/>
+            <keyword name="InsightCategory" id="QML.QtInsightTracker6.InsightCategory" ref="qml-qtinsighttracker-insightcategory.html"/>
+            <keyword name="InsightConfiguration" id="QML.InsightConfiguration" ref="qml-qtinsighttracker-insightconfiguration.html"/>
+            <keyword name="InsightConfiguration" id="QML.QtInsightTracker6.InsightConfiguration" ref="qml-qtinsighttracker-insightconfiguration.html"/>
+            <keyword name="InsightTracker" id="QML.InsightTracker" ref="qml-qtinsighttracker-insighttracker.html"/>
+            <keyword name="InsightTracker" id="QML.QtInsightTracker6.InsightTracker" ref="qml-qtinsighttracker-insighttracker.html"/>
+            <keyword name="QInsightConfiguration" id="QInsightConfiguration" ref="qinsightconfiguration.html"/>
+            <keyword name="QInsightTracker" id="QInsightTracker" ref="qinsighttracker.html"/>
+            <keyword name="Qt Insight Tracker" id="Qt Insight Tracker" ref="qtinsighttracker-index.html"/>
+            <keyword name="Qt Insight Tracker C++ Classes" id="Qt Insight Tracker C++ Classes" ref="qtinsighttracker-module.html"/>
+            <keyword name="Qt Insight Tracker Examples" id="Qt Insight Tracker Examples" ref="qtinsightracker-examples.html"/>
+            <keyword name="Qt Insight Tracker Overview" id="Qt Insight Tracker Overview" ref="qtinsighttracker-overview.html"/>
+            <keyword name="QtInsightTracker" id="QML.QtInsightTracker" ref="qtinsighttracker-qmlmodule.html"/>
+            <keyword name="appBuild" id="QInsightConfiguration::appBuild" ref="qinsightconfiguration.html#appBuild"/>
+            <keyword name="appBuild" id="InsightConfiguration::appBuild" ref="qml-qtinsighttracker-insightconfiguration.html#appBuild-prop"/>
+            <keyword name="appBuildChanged" id="QInsightConfiguration::appBuildChanged" ref="qinsightconfiguration.html#appBuild-prop"/>
+            <keyword name="batchSize" id="QInsightConfiguration::batchSize" ref="qinsightconfiguration.html#batchSize"/>
+            <keyword name="batchSize" id="InsightConfiguration::batchSize" ref="qml-qtinsighttracker-insightconfiguration.html#batchSize-prop"/>
+            <keyword name="batchSizeChanged" id="QInsightConfiguration::batchSizeChanged" ref="qinsightconfiguration.html#batchSize-prop"/>
+            <keyword name="categories" id="QInsightConfiguration::categories" ref="qinsightconfiguration.html#categories"/>
+            <keyword name="categories" id="InsightConfiguration::categories" ref="qml-qtinsighttracker-insightconfiguration.html#categories-prop"/>
+            <keyword name="categoriesChanged" id="QInsightConfiguration::categoriesChanged" ref="qinsightconfiguration.html#categories-prop"/>
+            <keyword name="category" id="InsightCategory::category" ref="qml-qtinsighttracker-insightcategory.html#category-attached-prop"/>
+            <keyword name="clearCache" id="QInsightTracker::clearCache" ref="qinsighttracker.html#clearCache"/>
+            <keyword name="clearCache" id="InsightTracker::clearCache" ref="qml-qtinsighttracker-insighttracker.html#clearCache-method"/>
+            <keyword name="configuration" id="QInsightTracker::configuration" ref="qinsighttracker.html#configuration"/>
+            <keyword name="deviceModel" id="QInsightConfiguration::deviceModel" ref="qinsightconfiguration.html#deviceModel"/>
+            <keyword name="deviceModel" id="InsightConfiguration::deviceModel" ref="qml-qtinsighttracker-insightconfiguration.html#deviceModel-prop"/>
+            <keyword name="deviceModelChanged" id="QInsightConfiguration::deviceModelChanged" ref="qinsightconfiguration.html#deviceModel-prop"/>
+            <keyword name="deviceScreenType" id="QInsightConfiguration::deviceScreenType" ref="qinsightconfiguration.html#deviceScreenType"/>
+            <keyword name="deviceScreenType" id="InsightConfiguration::deviceScreenType" ref="qml-qtinsighttracker-insightconfiguration.html#deviceScreenType-prop"/>
+            <keyword name="deviceScreenTypeChanged" id="QInsightConfiguration::deviceScreenTypeChanged" ref="qinsightconfiguration.html#deviceScreenType-prop"/>
+            <keyword name="deviceVariant" id="QInsightConfiguration::deviceVariant" ref="qinsightconfiguration.html#deviceVariant"/>
+            <keyword name="deviceVariant" id="InsightConfiguration::deviceVariant" ref="qml-qtinsighttracker-insightconfiguration.html#deviceVariant-prop"/>
+            <keyword name="deviceVariantChanged" id="QInsightConfiguration::deviceVariantChanged" ref="qinsightconfiguration.html#deviceVariant-prop"/>
+            <keyword name="dimensionData" id="QInsightTracker::dimensionData" ref="qinsighttracker.html#dimensionData"/>
+            <keyword name="dimensionData" id="InsightTracker::dimensionData" ref="qml-qtinsighttracker-insighttracker.html#dimensionData-method"/>
+            <keyword name="enabled" id="InsightTracker::enabled" ref="qml-qtinsighttracker-insighttracker.html#enabled-prop"/>
+            <keyword name="events" id="QInsightConfiguration::events" ref="qinsightconfiguration.html#events"/>
+            <keyword name="events" id="InsightConfiguration::events" ref="qml-qtinsighttracker-insightconfiguration.html#events-prop"/>
+            <keyword name="eventsChanged" id="QInsightConfiguration::eventsChanged" ref="qinsightconfiguration.html#event-prop"/>
+            <keyword name="interaction" id="QInsightTracker::interaction" ref="qinsighttracker.html#interaction"/>
+            <keyword name="interaction" id="InsightTracker::interaction" ref="qml-qtinsighttracker-insighttracker.html#interaction-method"/>
+            <keyword name="isEnabled" id="QInsightTracker::isEnabled" ref="qinsighttracker.html#isEnabled"/>
+            <keyword name="isValid" id="QInsightConfiguration::isValid" ref="qinsightconfiguration.html#isValid"/>
+            <keyword name="platform" id="QInsightConfiguration::platform" ref="qinsightconfiguration.html#platform"/>
+            <keyword name="platform" id="InsightConfiguration::platform" ref="qml-qtinsighttracker-insightconfiguration.html#platform-prop"/>
+            <keyword name="platformChanged" id="QInsightConfiguration::platformChanged" ref="qinsightconfiguration.html#platform-prop"/>
+            <keyword name="remoteConfig" id="QInsightConfiguration::remoteConfig" ref="qinsightconfiguration.html#remoteConfig"/>
+            <keyword name="remoteConfig" id="InsightConfiguration::remoteConfig" ref="qml-qtinsighttracker-insightconfiguration.html#remoteConfig-prop"/>
+            <keyword name="remoteConfigChanged" id="QInsightConfiguration::remoteConfigChanged" ref="qinsightconfiguration.html#remoteConfig-prop"/>
+            <keyword name="remoteConfigInterval" id="QInsightConfiguration::remoteConfigInterval" ref="qinsightconfiguration.html#remoteConfigInterval"/>
+            <keyword name="remoteConfigInterval" id="InsightConfiguration::remoteConfigInterval" ref="qml-qtinsighttracker-insightconfiguration.html#remoteConfigInterval-prop"/>
+            <keyword name="remoteConfigIntervalChanged" id="QInsightConfiguration::remoteConfigIntervalChanged" ref="qinsightconfiguration.html#remoteConfigInterval-prop"/>
+            <keyword name="server" id="QInsightConfiguration::server" ref="qinsightconfiguration.html#server"/>
+            <keyword name="server" id="InsightConfiguration::server" ref="qml-qtinsighttracker-insightconfiguration.html#server-prop"/>
+            <keyword name="serverChanged" id="QInsightConfiguration::serverChanged" ref="qinsightconfiguration.html#server-prop"/>
+            <keyword name="setAppBuild" id="QInsightConfiguration::setAppBuild" ref="qinsightconfiguration.html#setAppBuild"/>
+            <keyword name="setBatchSize" id="QInsightConfiguration::setBatchSize" ref="qinsightconfiguration.html#setBatchSize"/>
+            <keyword name="setCategories" id="QInsightConfiguration::setCategories" ref="qinsightconfiguration.html#setCategories"/>
+            <keyword name="setDeviceModel" id="QInsightConfiguration::setDeviceModel" ref="qinsightconfiguration.html#setDeviceModel"/>
+            <keyword name="setDeviceScreenType" id="QInsightConfiguration::setDeviceScreenType" ref="qinsightconfiguration.html#setDeviceScreenType"/>
+            <keyword name="setDeviceVariant" id="QInsightConfiguration::setDeviceVariant" ref="qinsightconfiguration.html#setDeviceVariant"/>
+            <keyword name="setEnabled" id="QInsightTracker::setEnabled" ref="qinsighttracker.html#setEnabled"/>
+            <keyword name="setEvents" id="QInsightConfiguration::setEvents" ref="qinsightconfiguration.html#setEvents"/>
+            <keyword name="setPlatform" id="QInsightConfiguration::setPlatform" ref="qinsightconfiguration.html#setPlatform"/>
+            <keyword name="setRemoteConfig" id="QInsightConfiguration::setRemoteConfig" ref="qinsightconfiguration.html#setRemoteConfig"/>
+            <keyword name="setRemoteConfigInterval" id="QInsightConfiguration::setRemoteConfigInterval" ref="qinsightconfiguration.html#setRemoteConfigInterval"/>
+            <keyword name="setServer" id="QInsightConfiguration::setServer" ref="qinsightconfiguration.html#setServer"/>
+            <keyword name="setStoragePath" id="QInsightConfiguration::setStoragePath" ref="qinsightconfiguration.html#setStoragePath"/>
+            <keyword name="setStorageSize" id="QInsightConfiguration::setStorageSize" ref="qinsightconfiguration.html#setStorageSize"/>
+            <keyword name="setStorageType" id="QInsightConfiguration::setStorageType" ref="qinsightconfiguration.html#setStorageType"/>
+            <keyword name="setSyncInterval" id="QInsightConfiguration::setSyncInterval" ref="qinsightconfiguration.html#setSyncInterval"/>
+            <keyword name="setToken" id="QInsightConfiguration::setToken" ref="qinsightconfiguration.html#setToken"/>
+            <keyword name="setUserId" id="QInsightConfiguration::setUserId" ref="qinsightconfiguration.html#setUserId"/>
+            <keyword name="startNewSession" id="QInsightTracker::startNewSession" ref="qinsighttracker.html#startNewSession"/>
+            <keyword name="startNewSession" id="InsightTracker::startNewSession" ref="qml-qtinsighttracker-insighttracker.html#startNewSession-method"/>
+            <keyword name="storagePath" id="QInsightConfiguration::storagePath" ref="qinsightconfiguration.html#storagePath"/>
+            <keyword name="storagePath" id="InsightConfiguration::storagePath" ref="qml-qtinsighttracker-insightconfiguration.html#storagePath-prop"/>
+            <keyword name="storagePathChanged" id="QInsightConfiguration::storagePathChanged" ref="qinsightconfiguration.html#storagePath-prop"/>
+            <keyword name="storageSize" id="QInsightConfiguration::storageSize" ref="qinsightconfiguration.html#storageSize"/>
+            <keyword name="storageSize" id="InsightConfiguration::storageSize" ref="qml-qtinsighttracker-insightconfiguration.html#storageSize-prop"/>
+            <keyword name="storageSizeChanged" id="QInsightConfiguration::storageSizeChanged" ref="qinsightconfiguration.html#storageSize-prop"/>
+            <keyword name="storageType" id="QInsightConfiguration::storageType" ref="qinsightconfiguration.html#storageType"/>
+            <keyword name="storageType" id="InsightConfiguration::storageType" ref="qml-qtinsighttracker-insightconfiguration.html#storageType-prop"/>
+            <keyword name="storageTypeChanged" id="QInsightConfiguration::storageTypeChanged" ref="qinsightconfiguration.html#storageType-prop"/>
+            <keyword name="syncInterval" id="QInsightConfiguration::syncInterval" ref="qinsightconfiguration.html#syncInterval"/>
+            <keyword name="syncInterval" id="InsightConfiguration::syncInterval" ref="qml-qtinsighttracker-insightconfiguration.html#syncInterval-prop"/>
+            <keyword name="syncIntervalChanged" id="QInsightConfiguration::syncIntervalChanged" ref="qinsightconfiguration.html#syncInterval-prop"/>
+            <keyword name="token" id="QInsightConfiguration::token" ref="qinsightconfiguration.html#token"/>
+            <keyword name="token" id="InsightConfiguration::token" ref="qml-qtinsighttracker-insightconfiguration.html#token-prop"/>
+            <keyword name="tokenChanged" id="QInsightConfiguration::tokenChanged" ref="qinsightconfiguration.html#token-prop"/>
+            <keyword name="transition" id="QInsightTracker::transition" ref="qinsighttracker.html#transition"/>
+            <keyword name="transition" id="InsightTracker::transition" ref="qml-qtinsighttracker-insighttracker.html#transition-method"/>
+            <keyword name="userId" id="QInsightConfiguration::userId" ref="qinsightconfiguration.html#userId"/>
+            <keyword name="userId" id="InsightConfiguration::userId" ref="qml-qtinsighttracker-insightconfiguration.html#userId-prop"/>
+            <keyword name="userIdChanged" id="QInsightConfiguration::userIdChanged" ref="qinsightconfiguration.html#userId-prop"/>
+            <keyword name="valid" id="InsightConfiguration::valid" ref="qml-qtinsighttracker-insightconfiguration.html#valid-prop"/>
+            <keyword name="~QInsightTracker" id="QInsightTracker::~QInsightTracker" ref="qinsighttracker.html#dtor.QInsightTracker"/>
+        </keywords>
+        <files>
+            <file>images/arrow_bc.png</file>
+            <file>images/bgrContent.png</file>
+            <file>images/btn_next.png</file>
+            <file>images/btn_prev.png</file>
+            <file>images/bullet_dn.png</file>
+            <file>images/bullet_sq.png</file>
+            <file>images/coffee_machine_overview.png</file>
+            <file>images/examples_run_settings.png</file>
+            <file>images/home.png</file>
+            <file>images/ico_note.png</file>
+            <file>images/ico_note_attention.png</file>
+            <file>images/ico_out.png</file>
+            <file>images/logo.png</file>
+            <file>qinsightconfiguration-members.html</file>
+            <file>qinsightconfiguration.html</file>
+            <file>qinsighttracker-members.html</file>
+            <file>qinsighttracker.html</file>
+            <file>qml-qtinsighttracker-insightcategory-members.html</file>
+            <file>qml-qtinsighttracker-insightcategory.html</file>
+            <file>qml-qtinsighttracker-insightconfiguration-members.html</file>
+            <file>qml-qtinsighttracker-insightconfiguration.html</file>
+            <file>qml-qtinsighttracker-insighttracker-members.html</file>
+            <file>qml-qtinsighttracker-insighttracker.html</file>
+            <file>qtinsightracker-examples.html</file>
+            <file>qtinsighttracker-coffee-example.html</file>
+            <file>qtinsighttracker-index.html</file>
+            <file>qtinsighttracker-module.html</file>
+            <file>qtinsighttracker-overview.html</file>
+            <file>qtinsighttracker-qmlmodule.html</file>
+            <file>style/offline-dark.css</file>
+            <file>style/offline-simple.css</file>
+            <file>style/offline.css</file>
+            <file>style/tech_preview.svg</file>
+        </files>
+    </filterSection>
+</QtHelpProject>

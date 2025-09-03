@@ -1,0 +1,397 @@
+************************************* Invoked: Thu Dec 5 11:34:44 2024
+[0] Arguments: qt-online-installer-windows-x64-4.8.1.exe, --mirror, https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml
+[7] Operations sanity check succeeded.
+[25] Using metadata cache from "C:/Users/User/AppData/Local/cache\\qt-unified-windows-online"
+[25] Found 63 cached items.
+[25] Reading Qt Account settings from disk: "C:/Users/User/AppData/Roaming/Qt/qtaccount.ini"
+[31] QtAccount information:
+[32] Login completed: false
+[32] Email: "harutyunyanlevon99@gmail.com"
+[32] Total number of licenses: 0
+[32] Account type: 3
+[32] Language: en-US
+[6610] Login completed to Qt Account: "harutyunyanlevon99@gmail.com"
+[7444] Warning: No licenses found. Continuing open source installation.
+[7445] Saving licenses to file: "C:/Users/User/AppData/Roaming/Qt/qtlicenses.ini"
+[7445] Saving Qt Account settings to file: "C:/Users/User/AppData/Roaming/Qt/qtaccount.ini"
+[7621] "Installation preconditions ok, installation can proceed!" [ "success" ]
+[16229] Fetching latest update information...
+[16326] Loaded from cache 63/155. Downloading remaining 92/155.
+[16327] Retrieving information from remote repositories...
+[17292] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/qt_patchers/673/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/qt_patchers/673/Updates.xml?2778557913 - server replied: Not Found.
+[17293] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtpdf/680/llvm_mingw/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtpdf/680/llvm_mingw/Updates.xml?2778557913 - server replied: Not Found.
+[17304] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_vcredist/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_vcredist/Updates.xml?2778557913 - server replied: Not Found.
+[17305] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_qtcreator_kits_and_debuggers/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_qtcreator_kits_and_debuggers/Updates.xml?2778557913 - server replied: Not Found.
+[17310] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_653_x86/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_653_x86/Updates.xml?2778557913 - server replied: Not Found.
+[17310] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/android/qt6_681/qt6_681_armv7/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/android/qt6_681/qt6_681_armv7/Updates.xml?2778557913 - server replied: Not Found.
+[17451] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_7_3/qt6_673_arm64_v8a/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_7_3/qt6_673_arm64_v8a/Updates.xml?2778557913 - server replied: Not Found.
+[17468] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/wasm/qt6_681/qt6_681_wasm_singlethread/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/wasm/qt6_681/qt6_681_wasm_singlethread/Updates.xml?2778557913 - server replied: Not Found.
+[17471] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/extensions/qtpdf/681/qt6_681_x86/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/extensions/qtpdf/681/qt6_681_x86/Updates.xml?2778557913 - server replied: Not Found.
+[17473] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/extensions/qtpdf/681/qt6_681_armv7/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/extensions/qtpdf/681/qt6_681_armv7/Updates.xml?2778557913 - server replied: Not Found.
+[17486] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/qt_patchers/663/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/qt_patchers/663/Updates.xml?2778557913 - server replied: Not Found.
+[17488] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_7_3/qt6_673_x86_64/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_7_3/qt6_673_x86_64/Updates.xml?2778557913 - server replied: Not Found.
+[17628] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/extensions/qtpdf/681/qt6_681_arm64_v8a/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/extensions/qtpdf/681/qt6_681_arm64_v8a/Updates.xml?2778557913 - server replied: Not Found.
+[17648] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtwebengine/680/src_doc_examples/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtwebengine/680/src_doc_examples/Updates.xml?2778557913 - server replied: Not Found.
+[17655] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_opensslv3_src/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_opensslv3_src/Updates.xml?2778557913 - server replied: Not Found.
+[17655] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_ninja/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_ninja/Updates.xml?2778557913 - server replied: Not Found.
+[17663] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/android/qt6_681/qt6_681_arm64_v8a/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/android/qt6_681/qt6_681_arm64_v8a/Updates.xml?2778557913 - server replied: Not Found.
+[17676] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/extensions/qtpdf/680/android/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/extensions/qtpdf/680/android/Updates.xml?2778557913 - server replied: Not Found.
+[17834] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/preview_main_node/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/preview_main_node/Updates.xml?2778557913 - server replied: Not Found.
+[17835] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/qt_patchers/681/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/qt_patchers/681/Updates.xml?2778557913 - server replied: Not Found.
+[17835] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_mingw90/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_mingw90/Updates.xml?2778557913 - server replied: Not Found.
+[17835] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/android/qt6_681/qt6_681_x86_64/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/android/qt6_681/qt6_681_x86_64/Updates.xml?2778557913 - server replied: Not Found.
+[17842] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtwebengine/680/msvc2022_64/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtwebengine/680/msvc2022_64/Updates.xml?2778557913 - server replied: Not Found.
+[17843] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/ifw/tools_ifw_48/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/ifw/tools_ifw_48/Updates.xml?2778557913 - server replied: Not Found.
+[17994] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtwebengine/681/msvc2022_64/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtwebengine/681/msvc2022_64/Updates.xml?2778557913 - server replied: Not Found.
+[17998] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtpdf/681/main/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtpdf/681/main/Updates.xml?2778557913 - server replied: Not Found.
+[17999] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/default_install/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/default_install/Updates.xml?2778557913 - server replied: Not Found.
+[18007] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_qtdesignstudio_generation2_lts/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_qtdesignstudio_generation2_lts/Updates.xml?2778557913 - server replied: Not Found.
+[18020] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_653/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_653/Updates.xml?2778557913 - server replied: Not Found.
+[18026] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_telemetry_gui/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_telemetry_gui/Updates.xml?2778557913 - server replied: Not Found.
+[18174] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtpdf/681/llvm_mingw/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtpdf/681/llvm_mingw/Updates.xml?2778557913 - server replied: Not Found.
+[18174] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/qt6_653_wasm_multithread/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/qt6_653_wasm_multithread/Updates.xml?2778557913 - server replied: Not Found.
+[18175] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/wasm/qt6_681/qt6_681_wasm_multithread/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/wasm/qt6_681/qt6_681_wasm_multithread/Updates.xml?2778557913 - server replied: Not Found.
+[18175] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtpdf/681/mingw/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtpdf/681/mingw/Updates.xml?2778557913 - server replied: Not Found.
+[18178] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_generic/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_generic/Updates.xml?2778557913 - server replied: Not Found.
+[18196] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtpdf/680/main/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtpdf/680/main/Updates.xml?2778557913 - server replied: Not Found.
+[18350] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_maintenance/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_maintenance/Updates.xml?2778557913 - server replied: Not Found.
+[18350] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_653_x86_64/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_653_x86_64/Updates.xml?2778557913 - server replied: Not Found.
+[18350] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/qt6_673_msvc2022/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/qt6_673_msvc2022/Updates.xml?2778557913 - server replied: Not Found.
+[18353] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtwebengine/680/main/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtwebengine/680/main/Updates.xml?2778557913 - server replied: Not Found.
+[18353] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_opensslv3_x64/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_opensslv3_x64/Updates.xml?2778557913 - server replied: Not Found.
+[18358] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/qt_patchers/dev/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/qt_patchers/dev/Updates.xml?2778557913 - server replied: Not Found.
+[18532] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/extensions/qtpdf/680/qt6_680_x86_64/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/extensions/qtpdf/680/qt6_680_x86_64/Updates.xml?2778557913 - server replied: Not Found.
+[18532] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_663_x86/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_663_x86/Updates.xml?2778557913 - server replied: Not Found.
+[18532] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_qtdesignstudio_generation2/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_qtdesignstudio_generation2/Updates.xml?2778557913 - server replied: Not Found.
+[18533] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/sdktool/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/sdktool/Updates.xml?2778557913 - server replied: Not Found.
+[18533] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/qt/qt6_681_windows_line_endings_src/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/qt/qt6_681_windows_line_endings_src/Updates.xml?2778557913 - server replied: Not Found.
+[18534] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtpdf/680/mingw/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtpdf/680/mingw/Updates.xml?2778557913 - server replied: Not Found.
+[18741] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/extensions/qtpdf/681/android/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/extensions/qtpdf/681/android/Updates.xml?2778557913 - server replied: Not Found.
+[18742] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/extensions/qtpdf/681/qt6_681_x86_64/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/extensions/qtpdf/681/qt6_681_x86_64/Updates.xml?2778557913 - server replied: Not Found.
+[18742] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_653_arm64_v8a/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_653_arm64_v8a/Updates.xml?2778557913 - server replied: Not Found.
+[18743] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_663_arm64_v8a/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_663_arm64_v8a/Updates.xml?2778557913 - server replied: Not Found.
+[18743] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/qt6_681/qt6_681/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/qt6_681/qt6_681/Updates.xml?2778557913 - server replied: Not Found.
+[18743] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/extensions/qtpdf/680/qt6_680_armv7/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/extensions/qtpdf/680/qt6_680_armv7/Updates.xml?2778557913 - server replied: Not Found.
+[18924] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/wasm/qt6_7_3/qt6_673_wasm_multithread/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/wasm/qt6_7_3/qt6_673_wasm_multithread/Updates.xml?2778557913 - server replied: Not Found.
+[18925] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/qt6_663/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/qt6_663/Updates.xml?2778557913 - server replied: Not Found.
+[18925] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_653_armv7/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_653_armv7/Updates.xml?2778557913 - server replied: Not Found.
+[18927] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/qt6_663_wasm_singlethread/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/qt6_663_wasm_singlethread/Updates.xml?2778557913 - server replied: Not Found.
+[18928] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_cmake/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_cmake/Updates.xml?2778557913 - server replied: Not Found.
+[18928] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtpdf/680/msvc2022_64/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtpdf/680/msvc2022_64/Updates.xml?2778557913 - server replied: Not Found.
+[19117] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_mingw/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_mingw/Updates.xml?2778557913 - server replied: Not Found.
+[19118] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_qtdesignstudio/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_qtdesignstudio/Updates.xml?2778557913 - server replied: Not Found.
+[19118] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/extensions/qtpdf/680/qt6_680_arm64_v8a/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/extensions/qtpdf/680/qt6_680_arm64_v8a/Updates.xml?2778557913 - server replied: Not Found.
+[19119] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/extensions/qtpdf/680/qt6_680_x86/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/extensions/qtpdf/680/qt6_680_x86/Updates.xml?2778557913 - server replied: Not Found.
+[19119] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtwebengine/681/src_doc_examples/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtwebengine/681/src_doc_examples/Updates.xml?2778557913 - server replied: Not Found.
+[19121] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/qtcreator/main_node/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/qtcreator/main_node/Updates.xml?2778557913 - server replied: Not Found.
+[19274] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/qt6_663_src_doc_examples/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/qt6_663_src_doc_examples/Updates.xml?2778557913 - server replied: Not Found.
+[19279] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/wasm/qt6_7_3/qt6_673_wasm_singlethread/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/wasm/qt6_7_3/qt6_673_wasm_singlethread/Updates.xml?2778557913 - server replied: Not Found.
+[19292] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/qt6_663_wasm_multithread/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/qt6_663_wasm_multithread/Updates.xml?2778557913 - server replied: Not Found.
+[19294] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/qt6_653/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/qt6_653/Updates.xml?2778557913 - server replied: Not Found.
+[19303] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/android/qt6_681/qt6_681_x86/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/android/qt6_681/qt6_681_x86/Updates.xml?2778557913 - server replied: Not Found.
+[19303] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtpdf/681/src_doc_examples/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtpdf/681/src_doc_examples/Updates.xml?2778557913 - server replied: Not Found.
+[19431] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_mingw1310/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_mingw1310/Updates.xml?2778557913 - server replied: Not Found.
+[19441] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/qt6_673/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/qt6_673/Updates.xml?2778557913 - server replied: Not Found.
+[19449] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_qtcreator_gui/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_qtcreator_gui/Updates.xml?2778557913 - server replied: Not Found.
+[19454] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/unified_patching/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/unified_patching/Updates.xml?2778557913 - server replied: Not Found.
+[19471] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_mingw81/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_mingw81/Updates.xml?2778557913 - server replied: Not Found.
+[19474] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_qtdesignstudio_generation2_preview/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_qtdesignstudio_generation2_preview/Updates.xml?2778557913 - server replied: Not Found.
+[19758] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_663_x86_64/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_663_x86_64/Updates.xml?2778557913 - server replied: Not Found.
+[19790] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_663_armv7/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_663_armv7/Updates.xml?2778557913 - server replied: Not Found.
+[19791] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/qt6_653_src_doc_examples/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/qt6_653_src_doc_examples/Updates.xml?2778557913 - server replied: Not Found.
+[19793] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_663/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_663/Updates.xml?2778557913 - server replied: Not Found.
+[19793] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_llvm_mingw1706/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/tools_llvm_mingw1706/Updates.xml?2778557913 - server replied: Not Found.
+[19793] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/qt6_673_src_doc_examples/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/qt6_673_src_doc_examples/Updates.xml?2778557913 - server replied: Not Found.
+[20006] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtpdf/681/msvc2022_64/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtpdf/681/msvc2022_64/Updates.xml?2778557913 - server replied: Not Found.
+[20006] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtpdf/680/src_doc_examples/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtpdf/680/src_doc_examples/Updates.xml?2778557913 - server replied: Not Found.
+[20007] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/extensions/main_node/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/extensions/main_node/Updates.xml?2778557913 - server replied: Not Found.
+[20007] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/qt6_653_wasm_singlethread/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/desktop/qt6_653_wasm_singlethread/Updates.xml?2778557913 - server replied: Not Found.
+[20008] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtwebengine/681/main/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/extensions/qtwebengine/681/main/Updates.xml?2778557913 - server replied: Not Found.
+[20058] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/license_agreements/licenses/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/all_os/license_agreements/licenses/Updates.xml?2778557913 - server replied: Not Found.
+[20168] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_7_3/qt6_673_armv7/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_7_3/qt6_673_armv7/Updates.xml?2778557913 - server replied: Not Found.
+[20170] Warning: Network error while downloading 'https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_7_3/qt6_673_x86/Updates.xml?2778557913': Error transferring https://qt.mirror.constant.com/online/qtsdkrepository/windows_x86/root/qt/Updates.xml/online/qtsdkrepository/windows_x86/android/qt6_7_3/qt6_673_x86/Updates.xml?2778557913 - server replied: Not Found.
+[20185] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20186] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20187] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20187] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20188] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20188] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20189] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20190] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20191] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20191] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20192] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20192] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20193] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20194] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20194] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20195] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20195] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20196] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20196] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20197] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20197] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20198] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20198] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20199] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20199] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20200] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20200] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20201] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20201] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20202] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20202] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20203] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20203] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20204] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20204] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20205] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20206] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20206] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20207] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20207] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20208] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20208] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20209] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20209] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20210] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20210] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20211] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20211] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20212] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20212] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20213] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20213] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20214] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20214] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20215] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20216] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20216] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20217] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20217] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20218] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20218] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20219] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20219] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20220] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20220] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20221] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20222] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20222] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20223] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20223] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20224] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20224] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20225] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20225] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20226] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20226] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20227] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20228] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20228] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20229] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20229] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20230] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20230] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20231] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20231] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20232] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20232] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20233] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20233] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20234] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20234] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20235] Warning: Cannot fetch a valid version of Updates.xml from repository "": "Opening and ending tag mismatch."
+[20247] Loading component scripts...
+[20286] Warning: Cannot find missing dependency "qt.tools.qtcreator" for "extensions.qtinsighttracker.681.android".
+[20286] Warning: Cannot find missing dependency "qt.qt6.653.win64_msvc2019_64" for "qt.qt6.653.addons.qtinsighttracker.win64_msvc2019_64".
+[20286] Warning: Cannot find missing dependency "qt.qt6.663.android_x86" for "qt.qt6.663.addons.qtinsighttracker.android_x86".
+[20286] Warning: Cannot find missing dependency "qt.tools.qtcreator" for "extensions.qtinsighttracker.680.android".
+[20286] Warning: Cannot find missing dependency "qt.qt6.673.win64_msvc2019_64" for "qt.qt6.673.addons.qtinsighttracker.win64_msvc2019_64".
+[20286] Warning: Cannot find missing dependency "qt.qt6.663.win64_msvc2019_64" for "qt.qt6.663.addons.qtinsighttracker.win64_msvc2019_64".
+[20286] Warning: Cannot find missing dependency "qt.qt6.673.android_x86_64" for "qt.qt6.673.addons.digital_advertising.android_x86_64".
+[20286] Warning: Cannot find missing dependency "qt.qt6.673.addons.qtwebview.android_x86_64" for "qt.qt6.673.addons.digital_advertising.android_x86_64".
+[20286] Warning: Cannot find missing dependency "qt.qt6.673.addons.qtwebsockets.android_x86_64" for "qt.qt6.673.addons.digital_advertising.android_x86_64".
+[20287] Warning: Cannot find missing dependency "qt.qt6.673.addons.qtmultimedia.android_x86_64" for "qt.qt6.673.addons.digital_advertising.android_x86_64".
+[20287] Warning: Cannot find missing dependency "qt.qt6.663.android_armv7" for "qt.qt6.663.addons.qtinsighttracker.android_armv7".
+[20287] Warning: Cannot find missing dependency "qt.qt6.653.android_x86_64" for "qt.qt6.653.addons.digital_advertising.android_x86_64".
+[20287] Warning: Cannot find missing dependency "qt.qt6.653.addons.qtwebview.android_x86_64" for "qt.qt6.653.addons.digital_advertising.android_x86_64".
+[20287] Warning: Cannot find missing dependency "qt.qt6.653.addons.qtwebsockets.android_x86_64" for "qt.qt6.653.addons.digital_advertising.android_x86_64".
+[20287] Warning: Cannot find missing dependency "qt.qt6.653.addons.qtmultimedia.android_x86_64" for "qt.qt6.653.addons.digital_advertising.android_x86_64".
+[20287] Warning: Cannot find missing dependency "qt.qt6.653.wasm_multithread" for "qt.qt6.653.addons.qtinsighttracker.wasm_multithread".
+[20287] Warning: Cannot find missing dependency "qt.qt6.663.android_x86_64" for "qt.qt6.663.addons.digital_advertising.android_x86_64".
+[20287] Warning: Cannot find missing dependency "qt.qt6.663.addons.qtwebview.android_x86_64" for "qt.qt6.663.addons.digital_advertising.android_x86_64".
+[20287] Warning: Cannot find missing dependency "qt.qt6.663.addons.qtwebsockets.android_x86_64" for "qt.qt6.663.addons.digital_advertising.android_x86_64".
+[20287] Warning: Cannot find missing dependency "qt.qt6.663.addons.qtmultimedia.android_x86_64" for "qt.qt6.663.addons.digital_advertising.android_x86_64".
+[20288] Warning: Cannot find missing dependency "qt.qt6.663.android_arm64_v8a" for "qt.qt6.663.addons.qtinsighttracker.android_arm64_v8a".
+[20288] Warning: Cannot find missing dependency "qt.qt6.653.win64_msvc2019_arm64" for "qt.qt6.653.addons.qtinsighttracker.win64_msvc2019_arm64".
+[20288] Warning: Cannot find missing dependency "qt.qt6.663.android_x86_64" for "qt.qt6.663.addons.qtinsighttracker.android_x86_64".
+[20288] Warning: Cannot find missing dependency "qt.qt6.673.android_x86_64" for "qt.qt6.673.addons.qtinsighttracker.android_x86_64".
+[20288] Warning: Cannot find missing dependency "qt.qt6.673.wasm_multithread" for "qt.qt6.673.addons.qtinsighttracker.wasm_multithread".
+[20288] Warning: Cannot find missing dependency "qt.qt6.673.wasm_singlethread" for "qt.qt6.673.addons.qtinsighttracker.wasm_singlethread".
+[20288] Warning: Cannot find missing dependency "qt.qt6.663.win64_msvc2019_arm64" for "qt.qt6.663.addons.qtinsighttracker.win64_msvc2019_arm64".
+[20288] Warning: Cannot find missing dependency "qt.qt6.653.android_x86_64" for "qt.qt6.653.addons.qtinsighttracker.android_x86_64".
+[20288] Warning: Cannot find missing dependency "qt.qt6.673.win64_msvc2019_arm64" for "qt.qt6.673.addons.qtinsighttracker.win64_msvc2019_arm64".
+[20288] Warning: Cannot find missing dependency "qt.qt6.653.android_armv7" for "qt.qt6.653.addons.qtinsighttracker.android_armv7".
+[20288] Warning: Cannot find missing dependency "qt.qt6.673.android_arm64_v8a" for "qt.qt6.673.addons.digital_advertising.android_arm64_v8a".
+[20288] Warning: Cannot find missing dependency "qt.qt6.673.addons.qtwebview.android_arm64_v8a" for "qt.qt6.673.addons.digital_advertising.android_arm64_v8a".
+[20289] Warning: Cannot find missing dependency "qt.qt6.673.addons.qtwebsockets.android_arm64_v8a" for "qt.qt6.673.addons.digital_advertising.android_arm64_v8a".
+[20289] Warning: Cannot find missing dependency "qt.qt6.673.addons.qtmultimedia.android_arm64_v8a" for "qt.qt6.673.addons.digital_advertising.android_arm64_v8a".
+[20289] Warning: Cannot find missing dependency "qt.qt6.673.win64_llvm_mingw" for "qt.qt6.673.addons.qtinsighttracker.win64_llvm_mingw".
+[20289] Warning: Cannot find missing dependency "qt.qt6.653.android_x86" for "qt.qt6.653.addons.qtinsighttracker.android_x86".
+[20289] Warning: Cannot find missing dependency "qt.qt6.673.android_arm64_v8a" for "qt.qt6.673.addons.qtinsighttracker.android_arm64_v8a".
+[20289] Warning: Cannot find missing dependency "qt.qt6.663.android_x86" for "qt.qt6.663.addons.digital_advertising.android_x86".
+[20289] Warning: Cannot find missing dependency "qt.qt6.663.addons.qtwebview.android_x86" for "qt.qt6.663.addons.digital_advertising.android_x86".
+[20289] Warning: Cannot find missing dependency "qt.qt6.663.addons.qtwebsockets.android_x86" for "qt.qt6.663.addons.digital_advertising.android_x86".
+[20289] Warning: Cannot find missing dependency "qt.qt6.663.addons.qtmultimedia.android_x86" for "qt.qt6.663.addons.digital_advertising.android_x86".
+[20290] Warning: Cannot find missing dependency "qt.qt6.653.win64_mingw" for "qt.qt6.653.addons.qtinsighttracker.win64_mingw".
+[20290] Warning: Cannot find missing dependency "qt.qt6.653.android_arm64_v8a" for "qt.qt6.653.addons.qtinsighttracker.android_arm64_v8a".
+[20290] Warning: Cannot find missing dependency "qt.qt6.673.android_armv7" for "qt.qt6.673.addons.digital_advertising.android_armv7".
+[20290] Warning: Cannot find missing dependency "qt.qt6.673.addons.qtwebview.android_armv7" for "qt.qt6.673.addons.digital_advertising.android_armv7".
+[20290] Warning: Cannot find missing dependency "qt.qt6.673.addons.qtwebsockets.android_armv7" for "qt.qt6.673.addons.digital_advertising.android_armv7".
+[20290] Warning: Cannot find missing dependency "qt.qt6.673.addons.qtmultimedia.android_armv7" for "qt.qt6.673.addons.digital_advertising.android_armv7".
+[20290] Warning: Cannot find missing dependency "qt.qt6.663.wasm_multithread" for "qt.qt6.663.addons.qtinsighttracker.wasm_multithread".
+[20291] Warning: Cannot find missing dependency "qt.qt6.663.wasm_singlethread" for "qt.qt6.663.addons.qtinsighttracker.wasm_singlethread".
+[20291] Warning: Cannot find missing dependency "qt.qt6.653.android_arm64_v8a" for "qt.qt6.653.addons.digital_advertising.android_arm64_v8a".
+[20291] Warning: Cannot find missing dependency "qt.qt6.653.addons.qtwebview.android_arm64_v8a" for "qt.qt6.653.addons.digital_advertising.android_arm64_v8a".
+[20291] Warning: Cannot find missing dependency "qt.qt6.653.addons.qtwebsockets.android_arm64_v8a" for "qt.qt6.653.addons.digital_advertising.android_arm64_v8a".
+[20291] Warning: Cannot find missing dependency "qt.qt6.653.addons.qtmultimedia.android_arm64_v8a" for "qt.qt6.653.addons.digital_advertising.android_arm64_v8a".
+[20291] Warning: Cannot find missing dependency "qt.qt6.663.win64_mingw" for "qt.qt6.663.addons.qtinsighttracker.win64_mingw".
+[20291] Warning: Cannot find missing dependency "qt.qt6.663.android_arm64_v8a" for "qt.qt6.663.addons.digital_advertising.android_arm64_v8a".
+[20291] Warning: Cannot find missing dependency "qt.qt6.663.addons.qtwebview.android_arm64_v8a" for "qt.qt6.663.addons.digital_advertising.android_arm64_v8a".
+[20291] Warning: Cannot find missing dependency "qt.qt6.663.addons.qtwebsockets.android_arm64_v8a" for "qt.qt6.663.addons.digital_advertising.android_arm64_v8a".
+[20291] Warning: Cannot find missing dependency "qt.qt6.663.addons.qtmultimedia.android_arm64_v8a" for "qt.qt6.663.addons.digital_advertising.android_arm64_v8a".
+[20291] Warning: Cannot find missing dependency "qt.qt6.673.android_x86" for "qt.qt6.673.addons.digital_advertising.android_x86".
+[20291] Warning: Cannot find missing dependency "qt.qt6.673.addons.qtwebview.android_x86" for "qt.qt6.673.addons.digital_advertising.android_x86".
+[20292] Warning: Cannot find missing dependency "qt.qt6.673.addons.qtwebsockets.android_x86" for "qt.qt6.673.addons.digital_advertising.android_x86".
+[20292] Warning: Cannot find missing dependency "qt.qt6.673.addons.qtmultimedia.android_x86" for "qt.qt6.673.addons.digital_advertising.android_x86".
+[20292] Warning: Cannot find missing dependency "qt.qt6.673.win64_mingw" for "qt.qt6.673.addons.qtinsighttracker.win64_mingw".
+[20292] Warning: Cannot find missing dependency "qt.qt6.653.wasm_singlethread" for "qt.qt6.653.addons.qtinsighttracker.wasm_singlethread".
+[20292] Warning: Cannot find missing dependency "qt.qt6.653.android_x86" for "qt.qt6.653.addons.digital_advertising.android_x86".
+[20292] Warning: Cannot find missing dependency "qt.qt6.653.addons.qtwebview.android_x86" for "qt.qt6.653.addons.digital_advertising.android_x86".
+[20292] Warning: Cannot find missing dependency "qt.qt6.653.addons.qtwebsockets.android_x86" for "qt.qt6.653.addons.digital_advertising.android_x86".
+[20292] Warning: Cannot find missing dependency "qt.qt6.653.addons.qtmultimedia.android_x86" for "qt.qt6.653.addons.digital_advertising.android_x86".
+[20292] Warning: Cannot find missing dependency "qt.qt6.653.android_armv7" for "qt.qt6.653.addons.digital_advertising.android_armv7".
+[20292] Warning: Cannot find missing dependency "qt.qt6.653.addons.qtwebview.android_armv7" for "qt.qt6.653.addons.digital_advertising.android_armv7".
+[20292] Warning: Cannot find missing dependency "qt.qt6.653.addons.qtwebsockets.android_armv7" for "qt.qt6.653.addons.digital_advertising.android_armv7".
+[20293] Warning: Cannot find missing dependency "qt.qt6.653.addons.qtmultimedia.android_armv7" for "qt.qt6.653.addons.digital_advertising.android_armv7".
+[20293] Warning: Cannot find missing dependency "qt.qt6.673.android_armv7" for "qt.qt6.673.addons.qtinsighttracker.android_armv7".
+[20293] Warning: Cannot find missing dependency "qt.qt6.673.android_x86" for "qt.qt6.673.addons.qtinsighttracker.android_x86".
+[20293] Warning: Cannot find missing dependency "qt.qt6.663.android_armv7" for "qt.qt6.663.addons.digital_advertising.android_armv7".
+[20293] Warning: Cannot find missing dependency "qt.qt6.663.addons.qtwebview.android_armv7" for "qt.qt6.663.addons.digital_advertising.android_armv7".
+[20293] Warning: Cannot find missing dependency "qt.qt6.663.addons.qtwebsockets.android_armv7" for "qt.qt6.663.addons.digital_advertising.android_armv7".
+[20293] Warning: Cannot find missing dependency "qt.qt6.663.addons.qtmultimedia.android_armv7" for "qt.qt6.663.addons.digital_advertising.android_armv7".
+[80711] Loading component scripts...
+[84979] Selected components without dependencies:
+qt.license.digital_advertising 
+extensions.qtinsighttracker 
+extensions.qtinsighttracker.680.src 
+extensions.qtinsighttracker.680.wasm_multithread 
+extensions.qtinsighttracker.680.wasm_singlethread 
+Components added as dependency for "extensions.qtinsighttracker.680":
+extensions.qtinsighttracker.680.doc 
+extensions.qtinsighttracker.680.examples 
+Components that have resolved dependencies:
+extensions.qtinsighttracker.680 
+extensions.qtinsighttracker.680.win64_llvm_mingw 
+extensions.qtinsighttracker.680.win64_msvc2022_arm64_cross_compiled 
+extensions.qtinsighttracker.680.win64_msvc2022_64 
+extensions.qtinsighttracker.680.win64_mingw
+[84980] Installation space required: "10.40 MB" Temporary space required: "2.67 MB" Local repository size: "0.00 bytes"
+[84981] Cache is on a different volume than the installation directory. Cache volume mount point: "C:\\" Free space available: "7.91 GB" Install volume mount point: "D:\\" Free space available: "115.97 GB"
+[85881] Saving uuid for: "harutyunyanlevon99@gmail.com"
+[85883] backup  operation: Mkdir
+[85883] 	- arguments: D:/Qt
+[85883] Done
+[85883] perform  operation: Mkdir
+[85883] 	- arguments: D:/Qt
+[85885] Done
+[85885] Preparing the installation...
+[85885] Install size: 12 components
+[85885] Downloading packages...
+[85886] Downloading archive "6.8.0-0-202410030748tqtc-qtinsighttracker-everywhere-src-6.8.0.zip.sha1" for component Sources.
+[87104] Downloading archive "6.8.0-0-202410030748tqtc-qtinsighttracker-everywhere-src-6.8.0.zip" for component Sources.
+[88659] Downloading archive "6.8.0-0-202410030751tqtc-qtinsighttracker-Linux-openSUSE_15_5-GCC-Linux-WebAssembly-X86_64.7z.sha1" for component WebAssembly (multi-threaded).
+[89754] Downloading archive "6.8.0-0-202410030751tqtc-qtinsighttracker-Linux-openSUSE_15_5-GCC-Linux-WebAssembly-X86_64.7z" for component WebAssembly (multi-threaded).
+[90897] Downloading archive "6.8.0-0-202410030751tqtc-qtinsighttracker-Windows-Windows_10_22H2-Clang-Windows-WebAssembly-X86_64.7z.sha1" for component WebAssembly (single-threaded).
+[91904] Downloading archive "6.8.0-0-202410030751tqtc-qtinsighttracker-Windows-Windows_10_22H2-Clang-Windows-WebAssembly-X86_64.7z" for component WebAssembly (single-threaded).
+[93131] Downloading archive "6.8.0-0-202410030748tqtc-qtinsighttracker-documentation.zip.sha1" for component Documentation for Qt 6.8.0 Insight Tracker.
+[94063] Downloading archive "6.8.0-0-202410030748tqtc-qtinsighttracker-documentation.zip" for component Documentation for Qt 6.8.0 Insight Tracker.
+[95309] Downloading archive "6.8.0-0-202410030748tqtc-qtinsighttracker-examples-6.8.0.7z.sha1" for component Examples for Qt 6.8.0 Insight Tracker.
+[96315] Downloading archive "6.8.0-0-202410030748tqtc-qtinsighttracker-examples-6.8.0.7z" for component Examples for Qt 6.8.0 Insight Tracker.
+[97817] Downloading archive "6.8.0-0-202410030748tqtc-qtinsighttracker-Windows-Windows_11_23H2-Clang-Windows-Windows_11_23H2-X86_64.7z.sha1" for component LLVM-MinGW 17.0.6 x64.
+[98835] Downloading archive "6.8.0-0-202410030748tqtc-qtinsighttracker-Windows-Windows_11_23H2-Clang-Windows-Windows_11_23H2-X86_64.7z" for component LLVM-MinGW 17.0.6 x64.
+[100060] Downloading archive "6.8.0-0-202410030748tqtc-qtinsighttracker-Windows-Windows_11_23H2-MSVC2022-Windows-Windows_11_23H2-ARM64.7z.sha1" for component MSVC 2022 ARM64.
+[101068] Downloading archive "6.8.0-0-202410030748tqtc-qtinsighttracker-Windows-Windows_11_23H2-MSVC2022-Windows-Windows_11_23H2-ARM64.7z" for component MSVC 2022 ARM64.
+[102399] Downloading archive "6.8.0-0-202410030748tqtc-qtinsighttracker-Windows-Windows_11_23H2-MSVC2022-Windows-Windows_11_23H2-X86_64.7z.sha1" for component MSVC 2022 x64.
+[103247] Downloading archive "6.8.0-0-202410030748tqtc-qtinsighttracker-Windows-Windows_11_23H2-MSVC2022-Windows-Windows_11_23H2-X86_64.7z" for component MSVC 2022 x64.
+[104469] Downloading archive "6.8.0-0-202410030748tqtc-qtinsighttracker-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z.sha1" for component MinGW 13.1.0 x64.
+[105481] Downloading archive "6.8.0-0-202410030748tqtc-qtinsighttracker-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z" for component MinGW 13.1.0 x64.
+[106706] Preparing to unpack components...
+[106725] backup extensions.qtinsighttracker.680.wasm_multithread concurrent operation: Extract
+[106725] 	- arguments: installer://extensions.qtinsighttracker.680.wasm_multithread/6.8.0-0-202410030751tqtc-qtinsighttracker-Linux-openSUSE_15_5-GCC-Linux-WebAssembly-X86_64.7z, D:/Qt
+[106725] Started
+[106725] backup extensions.qtinsighttracker.680.win64_msvc2022_64 concurrent operation: Extract
+[106725] 	- arguments: installer://extensions.qtinsighttracker.680.win64_msvc2022_64/6.8.0-0-202410030748tqtc-qtinsighttracker-Windows-Windows_11_23H2-MSVC2022-Windows-Windows_11_23H2-X86_64.7z, D:/Qt
+[106725] Started
+[106725] backup extensions.qtinsighttracker.680.wasm_singlethread concurrent operation: Extract
+[106725] 	- arguments: installer://extensions.qtinsighttracker.680.wasm_singlethread/6.8.0-0-202410030751tqtc-qtinsighttracker-Windows-Windows_10_22H2-Clang-Windows-WebAssembly-X86_64.7z, D:/Qt
+[106725] Started
+[106725] backup extensions.qtinsighttracker.680.examples concurrent operation: Extract
+[106725] 	- arguments: installer://extensions.qtinsighttracker.680.examples/6.8.0-0-202410030748tqtc-qtinsighttracker-examples-6.8.0.7z, D:/Qt
+[106725] Started
+[106725] backup extensions.qtinsighttracker.680.src concurrent operation: Extract
+[106725] 	- arguments: installer://extensions.qtinsighttracker.680.src/6.8.0-0-202410030748tqtc-qtinsighttracker-everywhere-src-6.8.0.zip, D:/Qt
+[106725] Started
+[106725] backup extensions.qtinsighttracker.680.win64_llvm_mingw concurrent operation: Extract
+[106725] 	- arguments: installer://extensions.qtinsighttracker.680.win64_llvm_mingw/6.8.0-0-202410030748tqtc-qtinsighttracker-Windows-Windows_11_23H2-Clang-Windows-Windows_11_23H2-X86_64.7z, D:/Qt
+[106725] Started
+[106725] backup extensions.qtinsighttracker.680.win64_msvc2022_arm64_cross_compiled concurrent operation: Extract
+[106725] 	- arguments: installer://extensions.qtinsighttracker.680.win64_msvc2022_arm64_cross_compiled/6.8.0-0-202410030748tqtc-qtinsighttracker-Windows-Windows_11_23H2-MSVC2022-Windows-Windows_11_23H2-ARM64.7z, D:/Qt
+[106725] Started
+[106725] backup extensions.qtinsighttracker.680.doc concurrent operation: Extract
+[106725] 	- arguments: installer://extensions.qtinsighttracker.680.doc/6.8.0-0-202410030748tqtc-qtinsighttracker-documentation.zip, D:/Qt
+[106725] Started
+[106728] backup extensions.qtinsighttracker.680.win64_mingw concurrent operation: Extract
+[106728] 	- arguments: installer://extensions.qtinsighttracker.680.win64_mingw/6.8.0-0-202410030748tqtc-qtinsighttracker-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z, D:/Qt
+[106728] Started
+[106740] Unpacking components...
+[106741] perform extensions.qtinsighttracker.680.src concurrent operation: Extract
+[106741] 	- arguments: installer://extensions.qtinsighttracker.680.src/6.8.0-0-202410030748tqtc-qtinsighttracker-everywhere-src-6.8.0.zip, D:/Qt
+[106741] Started
+[106746] perform extensions.qtinsighttracker.680.examples concurrent operation: Extract
+[106746] 	- arguments: installer://extensions.qtinsighttracker.680.examples/6.8.0-0-202410030748tqtc-qtinsighttracker-examples-6.8.0.7z, D:/Qt
+[106746] Started
+[106746] perform extensions.qtinsighttracker.680.win64_msvc2022_64 concurrent operation: Extract
+[106746] 	- arguments: installer://extensions.qtinsighttracker.680.win64_msvc2022_64/6.8.0-0-202410030748tqtc-qtinsighttracker-Windows-Windows_11_23H2-MSVC2022-Windows-Windows_11_23H2-X86_64.7z, D:/Qt
+[106746] Started
+[106746] perform extensions.qtinsighttracker.680.win64_msvc2022_arm64_cross_compiled concurrent operation: Extract
+[106746] 	- arguments: installer://extensions.qtinsighttracker.680.win64_msvc2022_arm64_cross_compiled/6.8.0-0-202410030748tqtc-qtinsighttracker-Windows-Windows_11_23H2-MSVC2022-Windows-Windows_11_23H2-ARM64.7z, D:/Qt
+[106746] Started
+[106747] perform extensions.qtinsighttracker.680.doc concurrent operation: Extract
+[106747] 	- arguments: installer://extensions.qtinsighttracker.680.doc/6.8.0-0-202410030748tqtc-qtinsighttracker-documentation.zip, D:/Qt
+[106747] Started
+[106747] perform extensions.qtinsighttracker.680.win64_mingw concurrent operation: Extract
+[106747] 	- arguments: installer://extensions.qtinsighttracker.680.win64_mingw/6.8.0-0-202410030748tqtc-qtinsighttracker-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z, D:/Qt
+[106747] Started
+[106747] perform extensions.qtinsighttracker.680.win64_llvm_mingw concurrent operation: Extract
+[106747] 	- arguments: installer://extensions.qtinsighttracker.680.win64_llvm_mingw/6.8.0-0-202410030748tqtc-qtinsighttracker-Windows-Windows_11_23H2-Clang-Windows-Windows_11_23H2-X86_64.7z, D:/Qt
+[106747] Started
+[106747] perform extensions.qtinsighttracker.680.wasm_multithread concurrent operation: Extract
+[106747] 	- arguments: installer://extensions.qtinsighttracker.680.wasm_multithread/6.8.0-0-202410030751tqtc-qtinsighttracker-Linux-openSUSE_15_5-GCC-Linux-WebAssembly-X86_64.7z, D:/Qt
+[106747] Started
+[106788] perform extensions.qtinsighttracker.680.wasm_singlethread concurrent operation: Extract
+[106788] 	- arguments: installer://extensions.qtinsighttracker.680.wasm_singlethread/6.8.0-0-202410030751tqtc-qtinsighttracker-Windows-Windows_10_22H2-Clang-Windows-WebAssembly-X86_64.7z, D:/Qt
+[106788] Started
+[106924] Installing component Qt Digital Advertising Plugin Licenses
+[106927] backup qt.license.digital_advertising operation: License
+[106927] 	- arguments:
+[106927] Done
+[106927] perform qt.license.digital_advertising operation: License
+[106927] 	- arguments:
+[106927] Done
+[106958] Writing maintenance tool: "D:/Qt/MaintenanceTool.exe.new"
+[106958] Writing maintenance tool.
+[107056] Wrote permissions for maintenance tool.
+[107122] Maintenance tool hard restart: false.
+[107123] Installation finished!

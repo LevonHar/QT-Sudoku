@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- qtinsighttracker-overview.qdoc -->
+  <meta name="description" content="Describes the Qt Insight Tracker module.">
+  <title>Qt Insight Tracker Overview | Qt Insight Tracker 6.8.0</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+</head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="https://doc.qt.io/qt/index.html">Qt 6.8</a></li>
+<li><a href="qtinsighttracker-index.html">Qt Insight Tracker</a></li>
+<li>Qt Insight Tracker Overview</li>
+<li id="buildversion"><a href="qtinsighttracker-index.html">Qt Insight Tracker | Commercial</a></li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#tracking-application-usage">Tracking Application Usage</a></li>
+<li class="level1"><a href="#automatic-event-tracking">Automatic Event Tracking</a></li>
+<li class="level1"><a href="#enabling-tracking">Enabling Tracking</a></li>
+<li class="level1"><a href="#configuration">Configuration</a></li>
+<li class="level1"><a href="#event-caching">Event Caching</a></li>
+<li class="level1"><a href="#event-filtering">Event Filtering</a></li>
+<li class="level1"><a href="#offline-usage">Offline Usage</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title">Qt Insight Tracker Overview</h1>
+<!-- $$$qtinsighttracker-overview.html-description -->
+<div class="descr" id="details">
+<h2 id="tracking-application-usage">Tracking Application Usage</h2>
+<p>You can use Qt Insight Tracker from your application code to track application usage with two event types: interactions and transitions.</p>
+<p>Use transition events to track the current state of the UI. Transition events can be sent whenever your application changes UI views or states, or whenever there are other UI flow changes such as dialog and notification pop-ups.</p>
+<p>From QML code, this can be done for example with:</p>
+<pre class="qml" translate="no">
+ <span class="name">onStateChanged</span>: <span class="name">InsightTracker</span>.<span class="name">transition</span>(<span class="name">applicationFlow</span>.<span class="name">state</span>);
+</pre>
+<p>Use interaction events to track which part of UI users interact with. Interaction events automatically include the current state of the UI, as reported using the transition event. Individual UI elements can send the event with QML code:</p>
+<pre class="qml" translate="no">
+ <span class="keyword">function</span> <span class="name">themeButton</span>() {
+     <span class="keyword">if</span> (<span class="name">Colors</span>.<span class="name">currentTheme</span> <span class="operator">==</span> <span class="name">Colors</span>.<span class="name">dark</span>) {
+         <span class="name">Colors</span>.<span class="name">currentTheme</span> <span class="operator">=</span> <span class="name">Colors</span>.<span class="name">light</span>
+     } <span class="keyword">else</span> {
+         <span class="name">Colors</span>.<span class="name">currentTheme</span> <span class="operator">=</span> <span class="name">Colors</span>.<span class="name">dark</span>
+     }
+
+     <span class="name">InsightTracker</span>.<span class="name">interaction</span>(<span class="string">&quot;theme&quot;</span>, <span class="string">&quot;dark theme&quot;</span>, <span class="name">Colors</span>.<span class="name">currentTheme</span> <span class="operator">==</span> <span class="name">Colors</span>.<span class="name">dark</span>);
+ }
+</pre>
+<p>Some additional information about the device (model, variant, screen resolution, and screen type) and the application (version, build, and Qt version) is sent automatically on the application start.</p>
+<p>A UUID is generated on the first use of Qt Insight Tracker and used in all the events sent to the back-end server. It can identify all the events coming from one particular device but not individual users.</p>
+<h2 id="automatic-event-tracking">Automatic Event Tracking</h2>
+<p>Qt Insight Tracker can track any event handled by the Qt's <a href="https://doc.qt.io/qt/eventsandfilters.html">event system</a>. Tracking these event does not require any changes to the application, unlike the interaction and transition events. All valid event types in <a href="https://doc.qt.io/qt/qevent.html#Type-enum" translate="no">QEvent::Type</a> can be used. Events are not tracked by default and you need to add events types that you want to track to the JSON configuration file.</p>
+<div class="admonition note">
+<p><b>Note: </b>Some of the event types can cause a very large number of tracked events and this may have an impact on your application performance, network usage and event quota in the Qt Insight Console.</p>
+</div>
+<h2 id="enabling-tracking">Enabling Tracking</h2>
+<p>Qt Insight Tracker does not collect or send any data unless the application explicitly enables it through the API. The application must have user's concent before enabling the tracking.</p>
+<h2 id="configuration">Configuration</h2>
+<p>You can configure Qt Insight Tracker with a JSON configuration file and with C++ and QML APIs. The configuration file is read at startup and you can change the values from application code. You must make all configuration changes before enabling the tracking.</p>
+<p>To configure Qt Insight Tracker using a configuration file, add the following JSON file:</p>
+<pre class="cpp" translate="no">
+ {
+     <span class="string">&quot;server&quot;</span> : <span class="string">&quot;collect-insight.qt.io&quot;</span><span class="operator">,</span>
+     <span class="string">&quot;token&quot;</span> : <span class="string">&quot;00000000-0000-0000-0000-000000000000&quot;</span><span class="operator">,</span>
+ }
+</pre>
+<p>A <code translate="no">token</code> is used to match the data your application sends to your Qt Insight Organization and you can find your token from the <a href="https://insight.qt.io">Qt Insight Console</a>.</p>
+<p>To configure Qt Insight Tracker from your application, add the following to your QML code:</p>
+<pre class="qml" translate="no">
+ <span class="type"><a href="qml-qtinsighttracker-insightconfiguration.html" translate="no">InsightConfiguration</a></span> {
+     <span class="name">token</span>: <span class="string">&quot;1234&quot;</span>
+     <span class="name">syncInterval</span>: <span class="number">3600</span>
+ }
+</pre>
+<p>or your C++ code:</p>
+<pre class="cpp" translate="no">
+ <span class="type"><a href="qinsighttracker.html" translate="no">QInsightTracker</a></span> tracker;
+ tracker<span class="operator">.</span>configuration()<span class="operator">.</span>syncInterval(<span class="number">3600</span>);
+</pre>
+<p>For more details on the configuration file syntax and the API, see <a href="qinsightconfiguration.html" translate="no">QInsightConfiguration</a>.</p>
+<h2 id="event-caching">Event Caching</h2>
+<p>By default, the tracked events are cached locally before being sent to the back-end server. The tracked info is then retained if network connectivity is not available or the application exits before the data has been sent. An SQLite database is used for caching, but the implementation allows adding other storage types later.</p>
+<h2 id="event-filtering">Event Filtering</h2>
+<p>Certain events can be filtered before they are sent to the back-end server. This can be done with categories which can be attached to the QML components using <a href="qml-qtinsighttracker-insightcategory.html" translate="no">InsightCategory</a> or used in the API calls.</p>
+<p>Then you can configure the tracker with <a href="qinsightconfiguration.html#setCategories" translate="no">QInsightConfiguration::setCategories</a>() to only track events with matching category.</p>
+<h2 id="offline-usage">Offline Usage</h2>
+<p>You can configure Qt Insight Tracker to work in an offline mode, which means that events are tracked normally to the local event cache but they are never sent to the back-end server. This is useful for devices that do not have network connectivity. To turn on offline mode, omit the <code translate="no">sync</code> interval from the configuration json or set all values to zero.</p>
+<p>Qt Insight Tracker comes with a separate command-line utility (<code translate="no">Qt Insight Uploader</code>) that you can use to send the events to the back-end at a later time. You need to retrive the database file from the device and then run the <code translate="no">insightuploader</code> utility on your PC.</p>
+</div>
+<!-- @@@qtinsighttracker-overview.html -->
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <abbr title="Copyright">&copy;</abbr> 2024 <span translate="no">The Qt Company Ltd.</span>
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the <span translate="no">Free Software Foundation</span>.<br/>    <span translate="no">Qt</span> and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of <span translate="no">The Qt Company Ltd.</span> in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+</body>
+</html>

@@ -1,0 +1,237 @@
+SPDXVersion: SPDX-2.3
+DataLicense: CC0-1.0
+SPDXID: SPDXRef-DOCUMENT
+DocumentName: qtinsighttracker-6.8.0
+DocumentNamespace: https://qt.io/spdxdocs/qtinsighttracker-6.8.0
+Creator: Organization: TheQtCompany
+Creator: Tool: Qt Build System
+CreatorComment: <text>This SPDX document was created from CMake 3.27.7, using the qt
+build system from https://code.qt.io/cgit/qt/qtbase.git/tree/cmake/QtPublicSbomHelpers.cmake</text>
+Created: 2024-10-02T15:56:03Z
+ExternalDocumentRef: DocumentRef-qtbase https://qt.io/spdxdocs/qtbase-6.8.0 SHA1: 7cd7c9909e1e9a7ae72566719377d63a56bc7ec3;
+ExternalDocumentRef: DocumentRef-qtdeclarative https://qt.io/spdxdocs/qtdeclarative-6.8.0 SHA1: 91b9d849899c0089c05e73849eeffd2685b9e262
+
+PackageName: Clang
+SPDXID: SPDXRef-compiler
+PackageVersion: 19.0.0
+PackageDownloadLocation: NOASSERTION
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PackageSupplier: Organization: Anonymous
+FilesAnalyzed: false
+PackageSummary: <text>The compiler as identified by CMake, running on Windows (AMD64)</text>
+PrimaryPackagePurpose: APPLICATION
+Relationship: SPDXRef-compiler BUILD_DEPENDENCY_OF SPDXRef-Package-qtinsighttracker
+RelationshipComment: <text>SPDXRef-Package-qtinsighttracker is built by compiler Clang (C:/Utils/emsdk/upstream/emscripten/em++.bat) version 19.0.0</text>
+
+PackageName: qtinsighttracker
+SPDXID: SPDXRef-Package-qtinsighttracker
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt:6.8.0:*:*:*:*:*:*:*
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtinsighttracker@6.8.0
+PackageVersion: 6.8.0
+PackageSupplier: Organization: TheQtCompany
+PackageDownloadLocation: git://code.qt.io/qt/qtinsighttracker.git
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: Copyright (C) 2024 The Qt Company Ltd.
+PackageHomePage: https://qt.io
+PackageComment: <text>Built by CMake 3.27.7 with Release configuration for Emscripten (x86)</text>
+PackageVerificationCode: 20f774a418be25bf7a410665b5f679d60b16567e
+BuiltDate: 2024-10-02T15:56:03Z
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-Package-qtinsighttracker
+
+PackageName: InsightTracker
+SPDXID: SPDXRef-Package-qtinsighttracker-qt-module-InsightTracker
+PackageDownloadLocation: git://code.qt.io/qt/qtinsighttracker.git
+PackageVersion: 6.8.0
+PackageSupplier: Organization: TheQtCompany
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+ExternalRef: PACKAGE-MANAGER purl pkg:github/qt/qtinsighttracker?library_name=InsightTracker#src/insighttracker
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtinsighttracker-InsightTracker?vcs_url=https://code.qt.io/qt/qtinsighttracker.git&library_name=InsightTracker#src/insighttracker
+FilesAnalyzed: true
+PackageCopyrightText: <text>Copyright (C) 2024 The Qt Company Ltd.</text>
+PrimaryPackagePurpose: LIBRARY
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qtinsighttracker:6.8.0:*:*:*:*:*:*:*
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt:6.8.0:*:*:*:*:*:*:*
+Relationship: SPDXRef-Package-qtinsighttracker-qt-module-InsightTracker DEPENDS_ON DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-PlatformModuleInternal
+Relationship: SPDXRef-Package-qtinsighttracker-qt-module-InsightTracker DEPENDS_ON DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-Core
+Relationship: SPDXRef-Package-qtinsighttracker-qt-module-InsightTracker DEPENDS_ON DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-Gui
+Relationship: SPDXRef-Package-qtinsighttracker-qt-module-InsightTracker DEPENDS_ON DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-Network
+Relationship: SPDXRef-Package-qtinsighttracker-qt-module-InsightTracker DEPENDS_ON DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-Sql
+Relationship: SPDXRef-Package-qtinsighttracker CONTAINS SPDXRef-Package-qtinsighttracker-qt-module-InsightTracker
+
+FileName: ./lib/libQt6InsightTracker.a
+SPDXID: SPDXRef-PackagedFile-qt-module-InsightTracker
+FileType: BINARY
+FileChecksum: SHA1: b850e16ef5f6ac5cb27cc55bccd071b61b246715
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) 2024 The Qt Company Ltd.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-qtinsighttracker-qt-module-InsightTracker CONTAINS SPDXRef-PackagedFile-qt-module-InsightTracker
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTracker GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/C:/Users/qt/work/qt/tqtc-qtinsighttracker/build/target/include/QtInsightTracker/qtinsighttrackerexports.h
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTracker GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsightconfiguration.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTracker GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsightconfiguration.h
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTracker GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsightconfiguration_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTracker GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsighttracker.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTracker GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsighttracker.h
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTracker GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsighttracker_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTracker GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsighttracker_p_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTracker GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qtinsighttracker_global.h
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTracker GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qtinsighttrackerexports.h
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTracker GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsightreporter.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTracker GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsightreporter_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTracker GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsighteventfilter.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTracker GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsighteventfilter_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTracker GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsightcategoryfilter_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTracker GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qinsightstorage_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTracker GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qtinsight.conf
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTracker GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/C:/Users/qt/work/qt/tqtc-qtinsighttracker/build/target/src/insighttracker/qtinsighttracker-config.h
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTracker GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/C:/Users/qt/work/qt/tqtc-qtinsighttracker/build/target/src/insighttracker/qtinsighttracker-config_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTracker GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/C:/Users/qt/work/qt/tqtc-qtinsighttracker/build/target/src/insighttracker/meta_types/qt6insighttracker_release_metatypes.json.gen
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTracker GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qsqlitestorage.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTracker GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttracker/qsqlitestorage_p.h
+
+PackageName: InsightTrackerQml
+SPDXID: SPDXRef-Package-qtinsighttracker-qt-module-InsightTrackerQml
+PackageDownloadLocation: git://code.qt.io/qt/qtinsighttracker.git
+PackageVersion: 6.8.0
+PackageSupplier: Organization: TheQtCompany
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+ExternalRef: PACKAGE-MANAGER purl pkg:github/qt/qtinsighttracker?library_name=InsightTrackerQml#src/insighttrackerqml
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtinsighttracker-InsightTrackerQml?vcs_url=https://code.qt.io/qt/qtinsighttracker.git&library_name=InsightTrackerQml#src/insighttrackerqml
+FilesAnalyzed: true
+PackageCopyrightText: <text>Copyright (C) 2024 The Qt Company Ltd.</text>
+PrimaryPackagePurpose: LIBRARY
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qtinsighttracker:6.8.0:*:*:*:*:*:*:*
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt:6.8.0:*:*:*:*:*:*:*
+Relationship: SPDXRef-Package-qtinsighttracker-qt-module-InsightTrackerQml DEPENDS_ON DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-PlatformModuleInternal
+Relationship: SPDXRef-Package-qtinsighttracker-qt-module-InsightTrackerQml DEPENDS_ON DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-Core
+Relationship: SPDXRef-Package-qtinsighttracker-qt-module-InsightTrackerQml DEPENDS_ON DocumentRef-qtdeclarative:SPDXRef-Package-qtdeclarative-qt-module-Qml
+Relationship: SPDXRef-Package-qtinsighttracker-qt-module-InsightTrackerQml DEPENDS_ON DocumentRef-qtdeclarative:SPDXRef-Package-qtdeclarative-qt-module-Quick
+Relationship: SPDXRef-Package-qtinsighttracker-qt-module-InsightTrackerQml DEPENDS_ON SPDXRef-Package-qtinsighttracker-qt-module-InsightTracker
+Relationship: SPDXRef-Package-qtinsighttracker CONTAINS SPDXRef-Package-qtinsighttracker-qt-module-InsightTrackerQml
+
+FileName: ./lib/libQt6InsightTrackerQml.a
+SPDXID: SPDXRef-PackagedFile-qt-module-InsightTrackerQml
+FileType: BINARY
+FileChecksum: SHA1: 5bf0db50e0a011b3c5caa2b20737e8d609aac8e9
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) 2024 The Qt Company Ltd.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-qtinsighttracker-qt-module-InsightTrackerQml CONTAINS SPDXRef-PackagedFile-qt-module-InsightTrackerQml
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTrackerQml GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/C:/Users/qt/work/qt/tqtc-qtinsighttracker/build/target/include/QtInsightTrackerQml/qtinsighttrackerqmlexports.h
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTrackerQml GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/qinsighttrackerqml.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTrackerQml GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/qinsighttrackerqml_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTrackerQml GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/qinsightqmlconfiguration.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTrackerQml GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/qinsightqmlconfiguration_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTrackerQml GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/qinsightcategory_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTrackerQml GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/qtinsighttrackerqmlexports.h
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTrackerQml GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/C:/Users/qt/work/qt/tqtc-qtinsighttracker/build/target/src/insighttrackerqml/meta_types/qt6insighttrackerqml_release_metatypes.json.gen
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTrackerQml GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/C:/Users/qt/work/qt/tqtc-qtinsighttracker/build/target/src/insighttrackerqml/insighttrackerqml_qmltyperegistrations.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-InsightTrackerQml GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/C:/Users/qt/work/qt/tqtc-qtinsighttracker/build/target/src/insighttrackerqml/.qt/rcc/qrc_qmake_QtInsightTracker.cpp
+
+PackageName: InsightTrackerQmlplugin
+SPDXID: SPDXRef-Package-qtinsighttracker-qt-plugin-InsightTrackerQmlplugin
+PackageDownloadLocation: git://code.qt.io/qt/qtinsighttracker.git
+PackageVersion: 6.8.0
+PackageSupplier: Organization: TheQtCompany
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+ExternalRef: PACKAGE-MANAGER purl pkg:github/qt/qtinsighttracker?library_name=InsightTrackerQmlplugin#src/insighttrackerqml
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtinsighttracker-InsightTrackerQmlplugin?vcs_url=https://code.qt.io/qt/qtinsighttracker.git&library_name=InsightTrackerQmlplugin#src/insighttrackerqml
+FilesAnalyzed: true
+PackageCopyrightText: <text>Copyright (C) 2024 The Qt Company Ltd.</text>
+PrimaryPackagePurpose: LIBRARY
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qtinsighttracker:6.8.0:*:*:*:*:*:*:*
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt:6.8.0:*:*:*:*:*:*:*
+Relationship: SPDXRef-Package-qtinsighttracker-qt-plugin-InsightTrackerQmlplugin DEPENDS_ON DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-PlatformPluginInternal
+Relationship: SPDXRef-Package-qtinsighttracker CONTAINS SPDXRef-Package-qtinsighttracker-qt-plugin-InsightTrackerQmlplugin
+
+FileName: ./qml/QtInsightTracker/libinsighttrackerqmlplugin.a
+SPDXID: SPDXRef-PackagedFile-qt-plugin-InsightTrackerQmlplugin
+FileType: BINARY
+FileChecksum: SHA1: 2a7cea710c39f18b33a91dfc80a00eaca233199e
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) 2024 The Qt Company Ltd.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-qtinsighttracker-qt-plugin-InsightTrackerQmlplugin CONTAINS SPDXRef-PackagedFile-qt-plugin-InsightTrackerQmlplugin
+Relationship: SPDXRef-PackagedFile-qt-plugin-InsightTrackerQmlplugin GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/insighttrackerqml/C:/Users/qt/work/qt/tqtc-qtinsighttracker/build/target/src/insighttrackerqml/InsightTrackerQmlplugin_QtInsightTrackerPlugin.cpp
+
+PackageName: QInsightTrackerPlugin
+SPDXID: SPDXRef-Package-qtinsighttracker-qt-plugin-QInsightTrackerPlugin
+PackageDownloadLocation: git://code.qt.io/qt/qtinsighttracker.git
+PackageVersion: 6.8.0
+PackageSupplier: Organization: TheQtCompany
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+ExternalRef: PACKAGE-MANAGER purl pkg:github/qt/qtinsighttracker?library_name=QInsightTrackerPlugin#src/plugins/insighttracker
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtinsighttracker-QInsightTrackerPlugin?vcs_url=https://code.qt.io/qt/qtinsighttracker.git&library_name=QInsightTrackerPlugin#src/plugins/insighttracker
+FilesAnalyzed: true
+PackageCopyrightText: <text>Copyright (C) 2024 The Qt Company Ltd.</text>
+PrimaryPackagePurpose: LIBRARY
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qtinsighttracker:6.8.0:*:*:*:*:*:*:*
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt:6.8.0:*:*:*:*:*:*:*
+Relationship: SPDXRef-Package-qtinsighttracker-qt-plugin-QInsightTrackerPlugin DEPENDS_ON DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-Core
+Relationship: SPDXRef-Package-qtinsighttracker-qt-plugin-QInsightTrackerPlugin DEPENDS_ON DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-PlatformPluginInternal
+Relationship: SPDXRef-Package-qtinsighttracker-qt-plugin-QInsightTrackerPlugin DEPENDS_ON SPDXRef-Package-qtinsighttracker-qt-module-InsightTracker
+Relationship: SPDXRef-Package-qtinsighttracker CONTAINS SPDXRef-Package-qtinsighttracker-qt-plugin-QInsightTrackerPlugin
+
+FileName: ./plugins/generic/libqinsighttracker.a
+SPDXID: SPDXRef-PackagedFile-qt-plugin-QInsightTrackerPlugin
+FileType: BINARY
+FileChecksum: SHA1: 08df8eb8870d3470bf17a4d2bd198cd273614486
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) 2024 The Qt Company Ltd.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-qtinsighttracker-qt-plugin-QInsightTrackerPlugin CONTAINS SPDXRef-PackagedFile-qt-plugin-QInsightTrackerPlugin
+Relationship: SPDXRef-PackagedFile-qt-plugin-QInsightTrackerPlugin GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/plugins/insighttracker/main.cpp
+Relationship: SPDXRef-PackagedFile-qt-plugin-QInsightTrackerPlugin GENERATED_FROM NOASSERTION
+RelationshipComment: C:/Users/qt/work/qt/tqtc-qtinsighttracker/src/plugins/insighttracker/C:/Users/qt/work/qt/tqtc-qtinsighttracker/build/target/src/plugins/insighttracker/meta_types/qt6qinsighttrackerplugin_release_metatypes.json.gen
+
+LicenseID: LicenseRef-Qt-Commercial
+ExtractedText: <text>Licensees holding valid commercial Qt licenses may use this software in
+accordance with the the terms contained in a written agreement between
+you and The Qt Company. Alternatively, the terms and conditions that were
+accepted by the licensee when buying and/or downloading the
+software do apply.
+
+For the latest licensing terms and conditions, see https://www.qt.io/terms-conditions.
+For further information use the contact form at https://www.qt.io/contact-us.
+</text>

@@ -1,0 +1,156 @@
+<Packages>
+    <ApplicationName>Qt</ApplicationName>
+    <ApplicationVersion>1.0.0</ApplicationVersion>
+    <Package>
+        <Name>extensions.qtinsighttracker</Name>
+        <Title>Qt Insight Tracker</Title>
+        <Description>Qt Insight Tracker is a commercial-only component, but the Qt Insight license allows using this component with open-source Qt, if it is used together with the Qt Insight service.&lt;br>&lt;br>Note: all supported components/targets are located under the main Qt node of the same version. For Linux desktop targets select 'Desktop', for macOS desktop targets select 'Desktop' and for iOS binaries select 'iOS', for Windows desktop targets select 'LLVM-MinGW-17.0.6 64-bit', 'MSVC 2022 64-bit', 'MSVC 2022 ARM64' and 'MinGW-13.1.0', for cross-compiled Android targets select 'Android' (armv7, arm64-v8a, x86 and x64) on all platforms and for cross-compiled WebAssembly targets select 'WebAssembly (multi/single-threaded)' on all platforms</Description>
+        <SortingPriority>0</SortingPriority>
+        <TreeName moveChildren="false"></TreeName>
+        <Version>6.8.1-0-202411221528</Version>
+        <LastUpdateDate></LastUpdateDate>
+        <InstallDate>2024-12-05</InstallDate>
+        <Size>0</Size>
+        <Checkable>true</Checkable>
+    </Package>
+    <Package>
+        <Name>extensions.qtinsighttracker.680</Name>
+        <Title>Qt 6.8.0 </Title>
+        <Description>Qt Insight Tracker extension for Qt 6.8.0</Description>
+        <SortingPriority>0</SortingPriority>
+        <TreeName moveChildren="false"></TreeName>
+        <Version>6.8.0-0-202410030748</Version>
+        <LastUpdateDate></LastUpdateDate>
+        <InstallDate>2024-12-05</InstallDate>
+        <Size>0</Size>
+        <Dependencies>extensions.qtinsighttracker.680.doc,extensions.qtinsighttracker.680.examples</Dependencies>
+        <Checkable>true</Checkable>
+    </Package>
+    <Package>
+        <Name>extensions.qtinsighttracker.680.doc</Name>
+        <Title>Documentation for Qt 6.8.0 Insight Tracker</Title>
+        <Description>Documentation for Qt 6.8.0 Insight Tracker</Description>
+        <SortingPriority>1</SortingPriority>
+        <TreeName moveChildren="false"></TreeName>
+        <Version>6.8.0-0-202410030748</Version>
+        <LastUpdateDate></LastUpdateDate>
+        <InstallDate>2024-12-05</InstallDate>
+        <Size>569934</Size>
+        <Virtual>true</Virtual>
+        <Checkable>true</Checkable>
+    </Package>
+    <Package>
+        <Name>extensions.qtinsighttracker.680.examples</Name>
+        <Title>Examples for Qt 6.8.0 Insight Tracker</Title>
+        <Description>Examples for Qt 6.8.0 Insight Tracker</Description>
+        <SortingPriority>1</SortingPriority>
+        <TreeName moveChildren="false"></TreeName>
+        <Version>6.8.0-0-202410030748</Version>
+        <LastUpdateDate></LastUpdateDate>
+        <InstallDate>2024-12-05</InstallDate>
+        <Size>669429</Size>
+        <Virtual>true</Virtual>
+        <Checkable>true</Checkable>
+    </Package>
+    <Package>
+        <Name>extensions.qtinsighttracker.680.src</Name>
+        <Title>Sources</Title>
+        <Description>Sources for Qt Insight Tracker.</Description>
+        <SortingPriority>0</SortingPriority>
+        <TreeName moveChildren="false"></TreeName>
+        <Version>6.8.0-0-202410030748</Version>
+        <LastUpdateDate></LastUpdateDate>
+        <InstallDate>2024-12-05</InstallDate>
+        <Size>993229</Size>
+        <Checkable>true</Checkable>
+    </Package>
+    <Package>
+        <Name>extensions.qtinsighttracker.680.wasm_multithread</Name>
+        <Title>WebAssembly (multi-threaded)</Title>
+        <Description>Pre-built Qt Insight Tracker for WebAssembly (multi-threaded).</Description>
+        <SortingPriority>0</SortingPriority>
+        <TreeName moveChildren="false"></TreeName>
+        <Version>6.8.0-0-202410030751</Version>
+        <LastUpdateDate></LastUpdateDate>
+        <InstallDate>2024-12-05</InstallDate>
+        <Size>745876</Size>
+        <Checkable>true</Checkable>
+    </Package>
+    <Package>
+        <Name>extensions.qtinsighttracker.680.wasm_singlethread</Name>
+        <Title>WebAssembly (single-threaded)</Title>
+        <Description>Pre-built Qt Insight Tracker for WebAssembly (single-threaded).</Description>
+        <SortingPriority>0</SortingPriority>
+        <TreeName moveChildren="false"></TreeName>
+        <Version>6.8.0-0-202410030751</Version>
+        <LastUpdateDate></LastUpdateDate>
+        <InstallDate>2024-12-05</InstallDate>
+        <Size>747714</Size>
+        <Checkable>true</Checkable>
+    </Package>
+    <Package>
+        <Name>extensions.qtinsighttracker.680.win64_llvm_mingw</Name>
+        <Title>LLVM-MinGW 17.0.6 x64</Title>
+        <Description>Pre-built Qt Insight Tracker x64.</Description>
+        <SortingPriority>0</SortingPriority>
+        <TreeName moveChildren="false"></TreeName>
+        <Version>6.8.0-0-202410030748</Version>
+        <LastUpdateDate></LastUpdateDate>
+        <InstallDate>2024-12-05</InstallDate>
+        <Size>800465</Size>
+        <Dependencies>extensions.qtinsighttracker.680</Dependencies>
+        <Checkable>true</Checkable>
+    </Package>
+    <Package>
+        <Name>extensions.qtinsighttracker.680.win64_mingw</Name>
+        <Title>MinGW 13.1.0 x64</Title>
+        <Description>Pre-built Qt Insight Tracker MinGW 13.1.0 x64.</Description>
+        <SortingPriority>0</SortingPriority>
+        <TreeName moveChildren="false"></TreeName>
+        <Version>6.8.0-0-202410030748</Version>
+        <LastUpdateDate></LastUpdateDate>
+        <InstallDate>2024-12-05</InstallDate>
+        <Size>1002887</Size>
+        <Dependencies>extensions.qtinsighttracker.680</Dependencies>
+        <Checkable>true</Checkable>
+    </Package>
+    <Package>
+        <Name>extensions.qtinsighttracker.680.win64_msvc2022_64</Name>
+        <Title>MSVC 2022 x64</Title>
+        <Description>Pre-built Qt Insight Tracker MSVC 2022 x64.</Description>
+        <SortingPriority>0</SortingPriority>
+        <TreeName moveChildren="false"></TreeName>
+        <Version>6.8.0-0-202410030748</Version>
+        <LastUpdateDate></LastUpdateDate>
+        <InstallDate>2024-12-05</InstallDate>
+        <Size>2047476</Size>
+        <Dependencies>extensions.qtinsighttracker.680</Dependencies>
+        <Checkable>true</Checkable>
+    </Package>
+    <Package>
+        <Name>extensions.qtinsighttracker.680.win64_msvc2022_arm64_cross_compiled</Name>
+        <Title>MSVC 2022 ARM64</Title>
+        <Description>Pre-built Qt Insight Tracker MSVC 2022 ARM64</Description>
+        <SortingPriority>0</SortingPriority>
+        <TreeName moveChildren="false"></TreeName>
+        <Version>6.8.0-0-202410030748</Version>
+        <LastUpdateDate></LastUpdateDate>
+        <InstallDate>2024-12-05</InstallDate>
+        <Size>2334414</Size>
+        <Dependencies>extensions.qtinsighttracker.680</Dependencies>
+        <Checkable>true</Checkable>
+    </Package>
+    <Package>
+        <Name>qt.license.digital_advertising</Name>
+        <Title>Qt Digital Advertising Plugin Licenses</Title>
+        <Description></Description>
+        <SortingPriority>0</SortingPriority>
+        <TreeName moveChildren="false"></TreeName>
+        <Version>1.0.2</Version>
+        <LastUpdateDate></LastUpdateDate>
+        <InstallDate>2024-12-05</InstallDate>
+        <Size>0</Size>
+        <ForcedInstallation>true</ForcedInstallation>
+        <Virtual>true</Virtual>
+    </Package>
+</Packages>

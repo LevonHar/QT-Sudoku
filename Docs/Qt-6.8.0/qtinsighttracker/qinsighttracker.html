@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- qinsighttracker.cpp -->
+  <meta name="description" content="Control the Qt Insight Tracker and send events to the back-end server.">
+  <title>QInsightTracker Class | Qt Insight Tracker 6.8.0</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+</head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="https://doc.qt.io/qt/index.html">Qt 6.8</a></li>
+<li><a href="qtinsighttracker-index.html">Qt Insight Tracker</a></li>
+<li><a href="qtinsighttracker-module.html" translate="no">C++ Classes</a></li>
+<li>QInsightTracker</li>
+<li id="buildversion"><a href="qtinsighttracker-index.html">Qt Insight Tracker | Commercial</a></li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#public-functions">Public Functions</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">QInsightTracker Class</h1>
+<!-- $$$QInsightTracker-brief -->
+<p>Control the Qt Insight Tracker and send events to the back-end server. <a href="#details">More...</a></p>
+<!-- @@@QInsightTracker -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Header:</td><td class="memItemRight bottomAlign"> <code translate="no">#include &lt;QInsightTracker&gt;</code></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> CMake:</td><td class="memItemRight bottomAlign"> <code translate="no">find_package(Qt6 REQUIRED COMPONENTS InsightTracker)</code><br/>
+<code translate="no">target_link_libraries(mytarget PRIVATE Qt6::InsightTracker)</code></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> qmake:</td><td class="memItemRight bottomAlign"> <code translate="no">QT += insighttracker</code></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> In QML:</td><td class="memItemRight bottomAlign"> <a href="qml-qtinsighttracker-insighttracker.html" translate="no">InsightTracker</a></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Inherits:</td><td class="memItemRight bottomAlign"> <a href="https://doc.qt.io/qt/qobject.html" translate="no">QObject</a></td></tr>
+</table></div>
+<ul>
+<li><a href="qinsighttracker-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="public-functions">Public Functions</h2>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> </td><td class="memItemRight bottomAlign"><b><a href="qinsighttracker.html#QInsightTracker" translate="no">QInsightTracker</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> </td><td class="memItemRight bottomAlign"><b><a href="qinsighttracker.html#dtor.QInsightTracker" translate="no">~QInsightTracker</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qinsighttracker.html#clearCache" translate="no">clearCache</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QInsightConfiguration *</td><td class="memItemRight bottomAlign"><b><a href="qinsighttracker.html#configuration" translate="no">configuration</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qinsighttracker.html#dimensionData" translate="no">dimensionData</a></b>(const QString &amp;<i>key</i>, QString &amp;<i>value</i>) const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qinsighttracker.html#interaction" translate="no">interaction</a></b>(const QString &amp;<i>name</i>, const QString &amp;<i>category</i> = QString()) const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qinsighttracker.html#interaction-1" translate="no">interaction</a></b>(const QString &amp;<i>name</i>, const QString &amp;<i>contextKey</i>, double <i>contextValue</i>, const QString &amp;<i>category</i> = QString()) const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> bool </td><td class="memItemRight bottomAlign"><b><a href="qinsighttracker.html#isEnabled" translate="no">isEnabled</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qinsighttracker.html#setEnabled" translate="no">setEnabled</a></b>(bool <i>enabled</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qinsighttracker.html#startNewSession" translate="no">startNewSession</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qinsighttracker.html#transition" translate="no">transition</a></b>(const QString &amp;<i>name</i>) const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qinsighttracker.html#transition-1" translate="no">transition</a></b>(const QString &amp;<i>name</i>, const QString &amp;<i>contextKey</i>, double <i>contextValue</i>) const</td></tr>
+</table></div>
+<!-- $$$QInsightTracker-description -->
+<div class="descr">
+<h2 id="details">Detailed Description</h2>
+<p>QInsightTracker provides a C++ API that can be used to control the tracker and to send events to the back-end server.</p>
+</div>
+<!-- @@@QInsightTracker -->
+<div class="func">
+<h2>Member Function Documentation</h2>
+<!-- $$$QInsightTracker[overload1]$$$QInsightTracker -->
+<h3 class="fn" translate="no" id="QInsightTracker">QInsightTracker::<span class="name">QInsightTracker</span>()</h3>
+<p>Constructs a tracker object. All tracker objects share the same back-end server and configuration.</p>
+<!-- @@@QInsightTracker -->
+<!-- $$$~QInsightTracker[overload1]$$$~QInsightTracker -->
+<h3 class="fn" translate="no" id="dtor.QInsightTracker"><code class="details extra" translate="no">[noexcept default]</code> QInsightTracker::<span class="name">~QInsightTracker</span>()</h3>
+<p>Destroys the tracker object and frees all allocated resources.</p>
+<!-- @@@~QInsightTracker -->
+<!-- $$$clearCache[overload1]$$$clearCache -->
+<h3 class="fn" translate="no" id="clearCache"><span class="type">void</span> QInsightTracker::<span class="name">clearCache</span>()</h3>
+<p>Clear all events from the local cache.</p>
+<!-- @@@clearCache -->
+<!-- $$$configuration[overload1]$$$configuration -->
+<h3 class="fn" translate="no" id="configuration"><span class="type"><a href="qinsightconfiguration.html" translate="no">QInsightConfiguration</a></span> *QInsightTracker::<span class="name">configuration</span>() const</h3>
+<p>Configure the tracker</p>
+<p><b>See also </b><a href="qinsightconfiguration.html" translate="no">QInsightConfiguration</a>.</p>
+<!-- @@@configuration -->
+<!-- $$$dimensionData[overload1]$$$dimensionDataconstQString&QString& -->
+<h3 class="fn" translate="no" id="dimensionData"><span class="type">void</span> QInsightTracker::<span class="name">dimensionData</span>(const <span class="type"><a href="https://doc.qt.io/qt/qstring.html" translate="no">QString</a></span> &amp;<i>key</i>, <span class="type"><a href="https://doc.qt.io/qt/qstring.html" translate="no">QString</a></span> &amp;<i>value</i>) const</h3>
+<p>Send custom dimension data in <i translate="no">key</i> / <i translate="no">value</i> pair.</p>
+<!-- @@@dimensionData -->
+<!-- $$$interaction[overload1]$$$interactionconstQString&constQString& -->
+<h3 class="fn" translate="no" id="interaction"><span class="type">void</span> QInsightTracker::<span class="name">interaction</span>(const <span class="type"><a href="https://doc.qt.io/qt/qstring.html" translate="no">QString</a></span> &amp;<i>name</i>, const <span class="type"><a href="https://doc.qt.io/qt/qstring.html" translate="no">QString</a></span> &amp;<i>category</i> = QString()) const</h3>
+<p>Send a interaction event <i translate="no">name</i>. The optional <i translate="no">category</i> parameter can be used to filter tracking of the events.</p>
+<p><b>See also </b><a href="qinsightconfiguration.html#setCategories" translate="no">QInsightConfiguration::setCategories</a>.</p>
+<!-- @@@interaction -->
+<!-- $$$interaction$$$interactionconstQString&constQString&doubleconstQString& -->
+<h3 class="fn" translate="no" id="interaction-1"><span class="type">void</span> QInsightTracker::<span class="name">interaction</span>(const <span class="type"><a href="https://doc.qt.io/qt/qstring.html" translate="no">QString</a></span> &amp;<i>name</i>, const <span class="type"><a href="https://doc.qt.io/qt/qstring.html" translate="no">QString</a></span> &amp;<i>contextKey</i>, <span class="type">double</span> <i>contextValue</i>, const <span class="type"><a href="https://doc.qt.io/qt/qstring.html" translate="no">QString</a></span> &amp;<i>category</i> = QString()) const</h3>
+<p>Send a interaction event <i translate="no">name</i> with additional context data. Context data can be sent as a key/value pair in <i translate="no">contextKey</i> and <i translate="no">contextValue</i>. The optional <i translate="no">category</i> parameter can be used to filter tracking of the events.</p>
+<p><b>See also </b><a href="qinsightconfiguration.html#setCategories" translate="no">QInsightConfiguration::setCategories</a>.</p>
+<!-- @@@interaction -->
+<!-- $$$isEnabled[overload1]$$$isEnabled -->
+<h3 class="fn" translate="no" id="isEnabled"><span class="type">bool</span> QInsightTracker::<span class="name">isEnabled</span>() const</h3>
+<p>Is tracking enabled. Returns true if tracking is enabled</p>
+<p><b>See also </b><a href="qinsighttracker.html#setEnabled" translate="no">QInsightTracker::setEnabled</a>.</p>
+<!-- @@@isEnabled -->
+<!-- $$$setEnabled[overload1]$$$setEnabledbool -->
+<h3 class="fn" translate="no" id="setEnabled"><span class="type">void</span> QInsightTracker::<span class="name">setEnabled</span>(<span class="type">bool</span> <i>enabled</i>)</h3>
+<p>Enable or disable tracking.</p>
+<p><b>See also </b><a href="qinsighttracker.html#isEnabled" translate="no">QInsightTracker::isEnabled</a>.</p>
+<!-- @@@setEnabled -->
+<!-- $$$startNewSession[overload1]$$$startNewSession -->
+<h3 class="fn" translate="no" id="startNewSession"><span class="type">void</span> QInsightTracker::<span class="name">startNewSession</span>()</h3>
+<p>Start a new session A new session id is generated and then used in all subsequent events.</p>
+<!-- @@@startNewSession -->
+<!-- $$$transition[overload1]$$$transitionconstQString& -->
+<h3 class="fn" translate="no" id="transition"><span class="type">void</span> QInsightTracker::<span class="name">transition</span>(const <span class="type"><a href="https://doc.qt.io/qt/qstring.html" translate="no">QString</a></span> &amp;<i>name</i>) const</h3>
+<p>Send a transition event <i translate="no">name</i>. Use transition events to track the current state of the UI. Transition events can be sent whenever your application changes UI views or states, or whenever there are other UI flow changes such as dialog and notification pop-ups.</p>
+<!-- @@@transition -->
+<!-- $$$transition$$$transitionconstQString&constQString&double -->
+<h3 class="fn" translate="no" id="transition-1"><span class="type">void</span> QInsightTracker::<span class="name">transition</span>(const <span class="type"><a href="https://doc.qt.io/qt/qstring.html" translate="no">QString</a></span> &amp;<i>name</i>, const <span class="type"><a href="https://doc.qt.io/qt/qstring.html" translate="no">QString</a></span> &amp;<i>contextKey</i>, <span class="type">double</span> <i>contextValue</i>) const</h3>
+<p>Send a transition event <i translate="no">name</i> with additional context data. Context data can be sent as a key/value pair in <i translate="no">contextKey</i> and <i translate="no">contextValue</i>. Use transition events to track the current state of the UI. Transition events can be sent whenever your application changes UI views or states, or whenever there are other UI flow changes such as dialog and notification pop-ups.</p>
+<!-- @@@transition -->
+</div>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <abbr title="Copyright">&copy;</abbr> 2024 <span translate="no">The Qt Company Ltd.</span>
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the <span translate="no">Free Software Foundation</span>.<br/>    <span translate="no">Qt</span> and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of <span translate="no">The Qt Company Ltd.</span> in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+</body>
+</html>

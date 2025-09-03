@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- qtinsighttracker.qdoc -->
+  <meta name="description" content="Provides Qt Insight Tracker.">
+  <title>Qt Insight Tracker 6.8.0</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+</head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="https://doc.qt.io/qt/index.html">Qt 6.8</a></li>
+<li>Qt Insight Tracker</li>
+<li id="buildversion">Qt Insight Tracker | Commercial</li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#using-the-module">Using the Module</a></li>
+<li class="level2"><a href="#building-with-cmake">Building with CMake</a></li>
+<li class="level2"><a href="#building-with-qmake">Building with qmake</a></li>
+<li class="level2"><a href="#overview">Overview</a></li>
+<li class="level1"><a href="#examples">Examples</a></li>
+<li class="level1"><a href="#api-reference">API Reference</a></li>
+<li class="level1"><a href="#licenses">Licenses</a></li>
+<li class="level1"><a href="#backwards-compatibility">Backwards Compatibility</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title">Qt Insight Tracker</h1>
+<!-- $$$qtinsighttracker-index.html-description -->
+<div class="descr" id="details">
+<p>Qt Insight is an analytics solution designed to provide real customer insights on the usage of your application or device. It was created for companies utilizing embedded technology to shed light on an application’s performance, usage, and user data that may not be otherwise attainable.</p>
+<p>Qt Insight Tracker provides C++ and QML APIs to track application usage through events and send the analytic data to a <a href="https://www.qt.io/product/insight">Qt Insight</a> back-end server.</p>
+<h2 id="using-the-module">Using the Module</h2>
+<p>Using a Qt module requires linking against the module library, either directly or through other dependencies. Several build tools have dedicated support for this, including CMake and qmake.</p>
+<p>To import the QML types into your application, use the following import statement in your .qml file:</p>
+<pre class="qml" translate="no">
+ import QtInsightTracker
+</pre>
+<h3 id="building-with-cmake">Building with CMake</h3>
+<p>Use the <code translate="no">find_package()</code> command to locate the needed module components in the Qt6 package:</p>
+<pre class="cpp plain" translate="no">
+ find_package(Qt6 REQUIRED COMPONENTS InsightTracker)
+ target_link_libraries(mytarget PRIVATE Qt::InsightTracker)
+</pre>
+<p>See also the <a href="https://doc.qt.io/qt/cmake-manual.html">Build with CMake</a> overview.</p>
+<h3 id="building-with-qmake">Building with qmake</h3>
+<p>To configure the module for building with qmake, add the module as a value of the QT variable in the project's .pro file:</p>
+<pre class="cpp plain" translate="no">
+ QT += insighttracker
+</pre>
+<h3 id="overview">Overview</h3>
+<p>For a more detailed overview of Qt Insight Tracker, see <a href="qtinsighttracker-overview.html">Qt Insight Tracker Overview</a>.</p>
+<h2 id="examples">Examples</h2>
+<ul>
+<li><a href="qtinsightracker-examples.html">Qt Insight Tracker Examples</a></li>
+</ul>
+<h2 id="api-reference">API Reference</h2>
+<ul>
+<li><a href="qtinsighttracker-module.html" translate="no">C++ Classes</a></li>
+<li><a href="qtinsighttracker-qmlmodule.html" translate="no">QML Types</a></li>
+</ul>
+<h2 id="licenses">Licenses</h2>
+<p>Qt Insight Tracker is available under commercial licenses from <a href="http://www.qt.io/about-us/">The Qt Company</a>. See <a href="https://doc.qt.io/qt/licensing.html">Qt Licensing</a> for further details.</p>
+<h2 id="backwards-compatibility">Backwards Compatibility</h2>
+<p>Qt Insight Tracker is continuously updated and improved base on user feedback, and new features are made available to previous versions in patch releases. In order to add new features, it may not always be possible to maintain source or binary compatibility. It's advisable to recompile your applications when updating to newer Qt Insight Tracker release.</p>
+</div>
+<!-- @@@qtinsighttracker-index.html -->
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <abbr title="Copyright">&copy;</abbr> 2024 <span translate="no">The Qt Company Ltd.</span>
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the <span translate="no">Free Software Foundation</span>.<br/>    <span translate="no">Qt</span> and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of <span translate="no">The Qt Company Ltd.</span> in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+</body>
+</html>
